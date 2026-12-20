@@ -1,0 +1,24 @@
+{
+  "name": "llm-german-tutor-benchmark",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Benchmark of local and cloud LLMs as German grammar checkers on real learner sentences (Falko-MERLIN, Perfekt tense).",
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "select": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --import ./src/ts-resolve.mjs src/benchmark/select.ts test",
+    "run:local": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --import ./src/ts-resolve.mjs src/benchmark/run.ts data/selection.json results/my-run 3",
+    "score": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --import ./src/ts-resolve.mjs src/benchmark/score.ts data/selection.json",
+    "run:openrouter": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --import ./src/ts-resolve.mjs src/benchmark/openrouter.ts",
+    "compare": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --import ./src/ts-resolve.mjs src/benchmark/compare.ts"
+  },
+  "dependencies": {
+    "openai": "^7.74.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  }
+}
