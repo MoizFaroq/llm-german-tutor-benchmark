@@ -1,0 +1,356 @@
+{
+ "model": "nvidia/nemotron-3.5-super-vl:free",
+ "runs": 3,
+ "checks": 246,
+ "metrics": {
+  "A2": {
+   "Verdict accuracy": [
+    [
+     18,
+     20
+    ],
+    [
+     18,
+     20
+    ],
+    [
+     18,
+     20
+    ]
+   ],
+   "Perfekt errors found and fixed": [
+    [
+     7,
+     9
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     7,
+     9
+    ]
+   ],
+   "Perfekt errors: verdict only": [
+    [
+     8,
+     9
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     8,
+     9
+    ]
+   ],
+   "Other errors: verdict incorrect": [
+    [
+     7,
+     7
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     7,
+     7
+    ]
+   ],
+   "Sentence false alarms": [
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "No-error: punctuation flagged": [
+    [
+     1,
+     4
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "Sentence false alarms (raw)": [
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "Perfekt false alarms": [
+    [
+     0,
+     11
+    ],
+    [
+     0,
+     11
+    ],
+    [
+     1,
+     11
+    ]
+   ]
+  },
+  "B1": {
+   "Verdict accuracy": [
+    [
+     58,
+     62
+    ],
+    [
+     60,
+     62
+    ],
+    [
+     60,
+     62
+    ]
+   ],
+   "Perfekt errors found and fixed": [
+    [
+     22,
+     24
+    ],
+    [
+     21,
+     24
+    ],
+    [
+     21,
+     24
+    ]
+   ],
+   "Perfekt errors: verdict only": [
+    [
+     24,
+     24
+    ],
+    [
+     24,
+     24
+    ],
+    [
+     24,
+     24
+    ]
+   ],
+   "Other errors: verdict incorrect": [
+    [
+     26,
+     28
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     28,
+     28
+    ]
+   ],
+   "Sentence false alarms": [
+    [
+     2,
+     10
+    ],
+    [
+     2,
+     10
+    ],
+    [
+     2,
+     10
+    ]
+   ],
+   "No-error: punctuation flagged": [
+    [
+     0,
+     10
+    ],
+    [
+     0,
+     10
+    ],
+    [
+     0,
+     10
+    ]
+   ],
+   "Sentence false alarms (raw)": [
+    [
+     2,
+     10
+    ],
+    [
+     2,
+     10
+    ],
+    [
+     2,
+     10
+    ]
+   ],
+   "Perfekt false alarms": [
+    [
+     0,
+     37
+    ],
+    [
+     0,
+     38
+    ],
+    [
+     0,
+     38
+    ]
+   ]
+  },
+  "All": {
+   "Verdict accuracy": [
+    [
+     76,
+     82
+    ],
+    [
+     78,
+     82
+    ],
+    [
+     78,
+     82
+    ]
+   ],
+   "Perfekt errors found and fixed": [
+    [
+     29,
+     33
+    ],
+    [
+     29,
+     33
+    ],
+    [
+     28,
+     33
+    ]
+   ],
+   "Perfekt errors: verdict only": [
+    [
+     32,
+     33
+    ],
+    [
+     32,
+     33
+    ],
+    [
+     32,
+     33
+    ]
+   ],
+   "Other errors: verdict incorrect": [
+    [
+     33,
+     35
+    ],
+    [
+     35,
+     35
+    ],
+    [
+     35,
+     35
+    ]
+   ],
+   "Sentence false alarms": [
+    [
+     2,
+     14
+    ],
+    [
+     3,
+     14
+    ],
+    [
+     3,
+     14
+    ]
+   ],
+   "No-error: punctuation flagged": [
+    [
+     1,
+     14
+    ],
+    [
+     0,
+     14
+    ],
+    [
+     0,
+     14
+    ]
+   ],
+   "Sentence false alarms (raw)": [
+    [
+     3,
+     14
+    ],
+    [
+     3,
+     14
+    ],
+    [
+     3,
+     14
+    ]
+   ],
+   "Perfekt false alarms": [
+    [
+     0,
+     48
+    ],
+    [
+     0,
+     49
+    ],
+    [
+     1,
+     49
+    ]
+   ]
+  }
+ },
+ "meanMs": 17508.040650406503,
+ "medianMs": 16039,
+ "quick": 48,
+ "errors": 4,
+ "sameVerdictAllRuns": 79,
+ "costUsd": 0,
+ "handPending": 0
+}
