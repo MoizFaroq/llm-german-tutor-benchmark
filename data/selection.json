@@ -1,0 +1,2998 @@
+{
+ "source": "Falko-MERLIN GEC corpus (Boyd 2018), test split; CEFR levels from MERLIN (Boyd et al. 2014) via UniversalCEFR merlin-de.json. CC BY-SA 4.0.",
+ "split": "test",
+ "matched": 94,
+ "excluded": 12,
+ "reclassified": 8,
+ "counts": {
+  "B1": {
+   "no-error": 10,
+   "other-errors": 28,
+   "perfekt-error": 24
+  },
+  "A2": {
+   "perfekt-error": 9,
+   "no-error": 4,
+   "other-errors": 7
+  }
+ },
+ "items": [
+  {
+   "line": 1250,
+   "textId": "1091_0000058",
+   "level": "B1",
+   "cls": "no-error",
+   "src": "Streu und Häuschen habe ich schon sauber gemacht .",
+   "trg": "Streu und Häuschen habe ich schon sauber gemacht .",
+   "learner": "Streu und Häuschen habe ich schon sauber gemacht.",
+   "edits": [],
+   "goldPerfekt": [
+    "habe",
+    "gemacht"
+   ]
+  },
+  {
+   "line": 1273,
+   "textId": "1091_0000198",
+   "level": "A2",
+   "cls": "perfekt-error",
+   "src": "Sehr geehrte Damen und Herren , mit Ihrer Anzeige wir am „ Stadt X-Wohnungsamt \" vom 1 . April gelesen .",
+   "trg": "Sehr geehrte Damen und Herren , wir haben Ihre Anzeige im \" Stadt X-Wohnungsamt \" vom 1 . April gelesen .",
+   "learner": "Sehr geehrte Damen und Herren, mit Ihrer Anzeige wir am „ Stadt X-Wohnungsamt \" vom 1. April gelesen.",
+   "edits": [
+    {
+     "a": 6,
+     "e": 7,
+     "type": "R:OTHER",
+     "orig": "mit",
+     "cor": "wir"
+    },
+    {
+     "a": 7,
+     "e": 7,
+     "type": "M:AUX",
+     "orig": "",
+     "cor": "haben"
+    },
+    {
+     "a": 7,
+     "e": 8,
+     "type": "R:DET:FORM",
+     "orig": "Ihrer",
+     "cor": "Ihre"
+    },
+    {
+     "a": 9,
+     "e": 10,
+     "type": "U:PRON",
+     "orig": "wir",
+     "cor": ""
+    },
+    {
+     "a": 10,
+     "e": 11,
+     "type": "R:ADP",
+     "orig": "am",
+     "cor": "im"
+    }
+   ],
+   "goldPerfekt": [
+    "haben",
+    "gelesen"
+   ]
+  },
+  {
+   "line": 1280,
+   "textId": "1023_0109500",
+   "level": "B1",
+   "cls": "other-errors",
+   "src": "0611 / 9988776 Sehr geehrte Damen und Herren , wie ich Ihrer Anzeige entnommen habe und mit grossem Interese gelesen habe .",
+   "trg": "0611 / 9988776 Sehr geehrte Damen und Herren , ich habe Ihrer Anzeige etwas entnommen und mit grossem Interesse gelesen .",
+   "learner": "0611 / 9988776 Sehr geehrte Damen und Herren, wie ich Ihrer Anzeige entnommen habe und mit grossem Interese gelesen habe.",
+   "edits": [
+    {
+     "a": 9,
+     "e": 10,
+     "type": "U:PRON",
+     "orig": "wie",
+     "cor": ""
+    },
+    {
+     "a": 11,
+     "e": 11,
+     "type": "M:AUX",
+     "orig": "",
+     "cor": "habe"
+    },
+    {
+     "a": 13,
+     "e": 13,
+     "type": "M:PRON",
+     "orig": "",
+     "cor": "etwas"
+    },
+    {
+     "a": 14,
+     "e": 15,
+     "type": "U:AUX",
+     "orig": "habe",
+     "cor": ""
+    },
+    {
+     "a": 18,
+     "e": 19,
+     "type": "R:SPELL",
+     "orig": "Interese",
+     "cor": "Interesse"
+    },
+    {
+     "a": 20,
+     "e": 21,
+     "type": "U:AUX",
+     "orig": "habe",
+     "cor": ""
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "gelesen"
+   ],
+   "autoCls": "perfekt-error",
+   "handNote": "the Perfekt forms are right; the gold moves the auxiliary only because it turns the learner's fragment (\"wie ich ... entnommen habe\") into a main clause"
+  },
+  {
+   "line": 1282,
+   "textId": "1023_0109500",
+   "level": "B1",
+   "cls": "perfekt-error",
+   "src": "Seit zwei Jahre habe ich in Spanien als Au-pair gearbeit und jetzt möchte ich in Deutschland eine neue Erfahrung mit einer Deutsche Familie zu haben .",
+   "trg": "Zwei Jahre habe ich in Spanien als Au-pair gearbeit und jetzt möchte ich in Deutschland eine neue Erfahrung mit einer deutschen Familie haben .",
+   "learner": "Seit zwei Jahre habe ich in Spanien als Au-pair gearbeit und jetzt möchte ich in Deutschland eine neue Erfahrung mit einer Deutsche Familie zu haben.",
+   "edits": [
+    {
+     "a": 0,
+     "e": 2,
+     "type": "U:ADP",
+     "orig": "Seit zwei",
+     "cor": "Zwei"
+    },
+    {
+     "a": 21,
+     "e": 22,
+     "type": "R:ADJ:FORM",
+     "orig": "Deutsche",
+     "cor": "deutschen"
+    },
+    {
+     "a": 23,
+     "e": 24,
+     "type": "U:PART",
+     "orig": "zu",
+     "cor": ""
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "gearbeitet"
+   ],
+   "autoCls": "other-errors",
+   "autoGoldPerfekt": [
+    "habe",
+    "gearbeit"
+   ],
+   "handNote": "the gold leaves the participle \"gearbeit\" uncorrected; it should be \"gearbeitet\""
+  },
+  {
+   "line": 1309,
+   "textId": "1031_0003391",
+   "level": "B1",
+   "cls": "other-errors",
+   "src": "Senat hat viele möglichkeit für Kinder und arme Leute gegeben .",
+   "trg": "Senat hat viele Möglichkeiten für Kinder und arme Leute gegeben ,",
+   "learner": "Senat hat viele möglichkeit für Kinder und arme Leute gegeben.",
+   "edits": [
+    {
+     "a": 3,
+     "e": 4,
+     "type": "R:MORPH",
+     "orig": "möglichkeit",
+     "cor": "Möglichkeiten"
+    }
+   ],
+   "goldPerfekt": [
+    "hat",
+    "gegeben"
+   ]
+  },
+  {
+   "line": 1322,
+   "textId": "1071_0024851",
+   "level": "A2",
+   "cls": "no-error",
+   "src": "Mein Freund Jens ich hab ´s gehört du bist Vater geworden .",
+   "trg": "Mein Freund Jens , ich hab´s gehört , du bist Vater geworden .",
+   "learner": "Mein Freund Jens ich hab´s gehört du bist Vater geworden.",
+   "edits": [
+    {
+     "a": 4,
+     "e": 6,
+     "type": "R:ORTH",
+     "orig": "hab ´s",
+     "cor": "hab´s"
+    }
+   ],
+   "goldPerfekt": [
+    "gehört",
+    "bist",
+    "geworden"
+   ],
+   "autoCls": "perfekt-error",
+   "handNote": "the only edit joins the apostrophe in \"hab ´s\", which the app's spacing already does (\"hab´s\")"
+  },
+  {
+   "line": 1330,
+   "textId": "1091_0000018",
+   "level": "B1",
+   "cls": "other-errors",
+   "src": "Stadt X , dem 05 . januar 2012 Lieber Julia , ich habe eine Fahrkarte für einen Wochenendausflug gekauft .",
+   "trg": "Stadt X , den 05 . Januar 2012 Liebe Julia , ich habe eine Fahrkarte für einen Wochenendausflug gekauft .",
+   "learner": "Stadt X, dem 05. januar 2012 Lieber Julia, ich habe eine Fahrkarte für einen Wochenendausflug gekauft.",
+   "edits": [
+    {
+     "a": 3,
+     "e": 4,
+     "type": "R:DET:FORM",
+     "orig": "dem",
+     "cor": "den"
+    },
+    {
+     "a": 8,
+     "e": 9,
+     "type": "R:NOUN:FORM",
+     "orig": "Lieber",
+     "cor": "Liebe"
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "gekauft"
+   ]
+  },
+  {
+   "line": 1343,
+   "textId": "1023_0103822",
+   "level": "B1",
+   "cls": "other-errors",
+   "src": "Ich interessiere mich für elektronische Datenverarbeitung , dafür habe ich Technicschule besucht um dass Wissenschaft zu besitzen , Als ich in Stadt X wohne und einen Wagen habe , bin ich sehr flexibil .",
+   "trg": "Ich interessiere mich für elektronische Datenverarbeitung , deshalb habe ich die Technikschule besucht , um die Wissenschaft zu besitzen . Da ich in Stadt X wohne und einen Wagen habe , bin ich sehr flexibel .",
+   "learner": "Ich interessiere mich für elektronische Datenverarbeitung, dafür habe ich Technicschule besucht um dass Wissenschaft zu besitzen, Als ich in Stadt X wohne und einen Wagen habe, bin ich sehr flexibil.",
+   "edits": [
+    {
+     "a": 7,
+     "e": 8,
+     "type": "R:ADV",
+     "orig": "dafür",
+     "cor": "deshalb"
+    },
+    {
+     "a": 10,
+     "e": 10,
+     "type": "M:DET",
+     "orig": "",
+     "cor": "die"
+    },
+    {
+     "a": 10,
+     "e": 11,
+     "type": "R:SPELL",
+     "orig": "Technicschule",
+     "cor": "Technikschule"
+    },
+    {
+     "a": 13,
+     "e": 14,
+     "type": "R:OTHER",
+     "orig": "dass",
+     "cor": "die"
+    },
+    {
+     "a": 18,
+     "e": 19,
+     "type": "R:SCONJ",
+     "orig": "Als",
+     "cor": "Da"
+    },
+    {
+     "a": 32,
+     "e": 33,
+     "type": "R:SPELL",
+     "orig": "flexibil",
+     "cor": "flexibel"
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "besucht"
+   ]
+  },
+  {
+   "line": 1344,
+   "textId": "1023_0103822",
+   "level": "B1",
+   "cls": "other-errors",
+   "src": "Ich habe durch ein Jahr in der Versicherungfirma im Verkauf gearbeitet und ich habe einen guten Kundenkontakt gehabt .",
+   "trg": "Ich habe ein Jahr in der Versicherungfirma im Verkauf gearbeitet und ich habe einen guten Kundenkontakt gehabt .",
+   "learner": "Ich habe durch ein Jahr in der Versicherungfirma im Verkauf gearbeitet und ich habe einen guten Kundenkontakt gehabt.",
+   "edits": [
+    {
+     "a": 2,
+     "e": 3,
+     "type": "U:ADP",
+     "orig": "durch",
+     "cor": ""
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "gearbeitet",
+    "habe",
+    "gehabt"
+   ]
+  },
+  {
+   "line": 1348,
+   "textId": "1023_0101844",
+   "level": "B1",
+   "cls": "other-errors",
+   "src": "Bewerbung als Vertriebspraktikantin Sehr geehrte Damen und Herren , ich habe Ihre Anzeige mit großerm Interesse im Zeitschrift gelesen .",
+   "trg": "Bewerbung als Vertriebspraktikantin Sehr geehrte Damen und Herren , ich habe Ihre Anzeige mit großem Interesse in einer Zeitschrift gelesen .",
+   "learner": "Bewerbung als Vertriebspraktikantin Sehr geehrte Damen und Herren, ich habe Ihre Anzeige mit großerm Interesse im Zeitschrift gelesen.",
+   "edits": [
+    {
+     "a": 14,
+     "e": 15,
+     "type": "R:SPELL",
+     "orig": "großerm",
+     "cor": "großem"
+    },
+    {
+     "a": 16,
+     "e": 17,
+     "type": "R:ADP",
+     "orig": "im",
+     "cor": "in"
+    },
+    {
+     "a": 17,
+     "e": 17,
+     "type": "M:DET",
+     "orig": "",
+     "cor": "einer"
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "gelesen"
+   ]
+  },
+  {
+   "line": 1353,
+   "textId": "1023_0101844",
+   "level": "B1",
+   "cls": "other-errors",
+   "src": "Als ich in Turkey war , habe ich elf Jahre als Lehrerin gearbeitet .",
+   "trg": "Als ich in der Türkei war , habe ich elf Jahre als Lehrerin gearbeitet .",
+   "learner": "Als ich in Turkey war, habe ich elf Jahre als Lehrerin gearbeitet.",
+   "edits": [
+    {
+     "a": 3,
+     "e": 3,
+     "type": "M:DET",
+     "orig": "",
+     "cor": "der"
+    },
+    {
+     "a": 3,
+     "e": 4,
+     "type": "R:SPELL",
+     "orig": "Turkey",
+     "cor": "Türkei"
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "gearbeitet"
+   ]
+  },
+  {
+   "line": 1394,
+   "textId": "1061_0120319",
+   "level": "B1",
+   "cls": "perfekt-error",
+   "src": "Deswegen hat sie einen zum Geburtstag gekrigt .",
+   "trg": "Deswegen hat sie einen zum Geburtstag gekriegt .",
+   "learner": "Deswegen hat sie einen zum Geburtstag gekrigt.",
+   "edits": [
+    {
+     "a": 6,
+     "e": 7,
+     "type": "R:SPELL",
+     "orig": "gekrigt",
+     "cor": "gekriegt"
+    }
+   ],
+   "goldPerfekt": [
+    "hat",
+    "gekriegt"
+   ]
+  },
+  {
+   "line": 1411,
+   "textId": "1091_0000265",
+   "level": "A2",
+   "cls": "other-errors",
+   "src": "Julia , Ich habe einen Wochenendausflug für Sommer Olimpic nach London gekauft Leider , Ich Kann nicht fahren , weil ich in die Kirche arbeiten muss und kein Zeit habe .",
+   "trg": "Julia , ich habe einen Wochenendausflug zur Sommerolympiade nach London gekauft . Leider kann ich nicht fahren , weil ich in der Kirche arbeiten muss und keine Zeit habe .",
+   "learner": "Julia, Ich habe einen Wochenendausflug für Sommer Olimpic nach London gekauft Leider, Ich Kann nicht fahren, weil ich in die Kirche arbeiten muss und kein Zeit habe.",
+   "edits": [
+    {
+     "a": 6,
+     "e": 7,
+     "type": "R:ADP",
+     "orig": "für",
+     "cor": "zur"
+    },
+    {
+     "a": 7,
+     "e": 8,
+     "type": "R:NOUN",
+     "orig": "Sommer",
+     "cor": "Sommerolympiade"
+    },
+    {
+     "a": 8,
+     "e": 9,
+     "type": "U:PNOUN",
+     "orig": "Olimpic",
+     "cor": ""
+    },
+    {
+     "a": 14,
+     "e": 16,
+     "type": "R:WO",
+     "orig": "Ich Kann",
+     "cor": "kann ich"
+    },
+    {
+     "a": 22,
+     "e": 23,
+     "type": "R:DET:FORM",
+     "orig": "die",
+     "cor": "der"
+    },
+    {
+     "a": 27,
+     "e": 28,
+     "type": "R:DET:FORM",
+     "orig": "kein",
+     "cor": "keine"
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "gekauft"
+   ]
+  },
+  {
+   "line": 1439,
+   "textId": "1061_0120297",
+   "level": "B1",
+   "cls": "perfekt-error",
+   "src": "Wir können zusammen ein ausflug machen an Silvester habe ich viel spaß mit meiner familie gemacht Am Abend wir haben - zusammen gegessen und wir auch uns das Feuerwerk angesehen haben .",
+   "trg": "Wir können zusammen einen Ausflug machen . An Silvester habe ich viel Spaß mit meiner Familie gemacht . Am Abend haben wir zusammen gegessen und wir haben uns auch das Feuerwerk angesehen .",
+   "learner": "Wir können zusammen ein ausflug machen an Silvester habe ich viel spaß mit meiner familie gemacht Am Abend wir haben - zusammen gegessen und wir auch uns das Feuerwerk angesehen haben.",
+   "edits": [
+    {
+     "a": 3,
+     "e": 4,
+     "type": "R:OTHER",
+     "orig": "ein",
+     "cor": "einen"
+    },
+    {
+     "a": 18,
+     "e": 20,
+     "type": "R:WO",
+     "orig": "wir haben",
+     "cor": "haben wir"
+    },
+    {
+     "a": 25,
+     "e": 25,
+     "type": "M:AUX",
+     "orig": "",
+     "cor": "haben"
+    },
+    {
+     "a": 25,
+     "e": 27,
+     "type": "R:WO",
+     "orig": "auch uns",
+     "cor": "uns auch"
+    },
+    {
+     "a": 30,
+     "e": 31,
+     "type": "U:AUX",
+     "orig": "haben",
+     "cor": ""
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "gemacht",
+    "haben",
+    "gegessen",
+    "haben",
+    "angesehen"
+   ]
+  },
+  {
+   "line": 1443,
+   "textId": "1061_0120496",
+   "level": "B1",
+   "cls": "perfekt-error",
+   "src": "Die Silvesternacht haben Maria und ich wie jedes Jahr mit Stefan und Katharina verbracht , Wir habe zusammen getanzt und getrunken , das war sehr schön .",
+   "trg": "Die Silvesternacht haben Maria und ich wie jedes Jahr mit Stefan und Katharina verbracht , wir haben zusammen getanzt und getrunken , das war sehr schön .",
+   "learner": "Die Silvesternacht haben Maria und ich wie jedes Jahr mit Stefan und Katharina verbracht, Wir habe zusammen getanzt und getrunken, das war sehr schön.",
+   "edits": [
+    {
+     "a": 16,
+     "e": 17,
+     "type": "R:AUX:FORM",
+     "orig": "habe",
+     "cor": "haben"
+    }
+   ],
+   "goldPerfekt": [
+    "haben",
+    "verbracht",
+    "haben",
+    "getanzt",
+    "getrunken"
+   ]
+  },
+  {
+   "line": 1507,
+   "textId": "1091_0000261",
+   "level": "B1",
+   "cls": "no-error",
+   "src": "Aber Ich habe die Fahrkarte schon gekauft , und die Fahrkarte kann Ich auch nicht zurückgeben , möchtest du die Fahrkarte haben ?",
+   "trg": "Aber ich habe die Fahrkarte schon gekauft , und die Fahrkarte kann ich auch nicht zurückgeben . Möchtest du die Fahrkarte haben ?",
+   "learner": "Aber Ich habe die Fahrkarte schon gekauft, und die Fahrkarte kann Ich auch nicht zurückgeben, möchtest du die Fahrkarte haben?",
+   "edits": [],
+   "goldPerfekt": [
+    "habe",
+    "gekauft"
+   ]
+  },
+  {
+   "line": 1512,
+   "textId": "1061_0120350",
+   "level": "B1",
+   "cls": "other-errors",
+   "src": "Ich frohe mich , dass du mir geschrieben hast .",
+   "trg": "Ich freue mich , dass du mir geschrieben hast .",
+   "learner": "Ich frohe mich, dass du mir geschrieben hast.",
+   "edits": [
+    {
+     "a": 1,
+     "e": 2,
+     "type": "R:VERB",
+     "orig": "frohe",
+     "cor": "freue"
+    }
+   ],
+   "goldPerfekt": [
+    "geschrieben",
+    "hast"
+   ]
+  },
+  {
+   "line": 1514,
+   "textId": "1061_0120350",
+   "level": "B1",
+   "cls": "perfekt-error",
+   "src": "Mein Mann hat endlich einen Arbeitplatz gefundet und ich habe nach zwei Wochen bis der Deutschkurs fertig ist .",
+   "trg": "Mein Mann hat endlich einen Arbeitplatz gefunden und ich habe noch zwei Wochen , bis der Deutschkurs fertig ist .",
+   "learner": "Mein Mann hat endlich einen Arbeitplatz gefundet und ich habe nach zwei Wochen bis der Deutschkurs fertig ist.",
+   "edits": [
+    {
+     "a": 6,
+     "e": 7,
+     "type": "R:SPELL",
+     "orig": "gefundet",
+     "cor": "gefunden"
+    },
+    {
+     "a": 10,
+     "e": 11,
+     "type": "R:OTHER",
+     "orig": "nach",
+     "cor": "noch"
+    }
+   ],
+   "goldPerfekt": [
+    "hat",
+    "gefunden"
+   ]
+  },
+  {
+   "line": 1516,
+   "textId": "1061_0120350",
+   "level": "B1",
+   "cls": "other-errors",
+   "src": "Ich finde sehr gut , dass du deinen Sohn eine Katze geschenkt hast .",
+   "trg": "Ich finde sehr gut , dass du deinem Sohn eine Katze geschenkt hast .",
+   "learner": "Ich finde sehr gut, dass du deinen Sohn eine Katze geschenkt hast.",
+   "edits": [
+    {
+     "a": 7,
+     "e": 8,
+     "type": "R:DET:FORM",
+     "orig": "deinen",
+     "cor": "deinem"
+    }
+   ],
+   "goldPerfekt": [
+    "geschenkt",
+    "hast"
+   ]
+  },
+  {
+   "line": 1519,
+   "textId": "1061_0120350",
+   "level": "B1",
+   "cls": "other-errors",
+   "src": "Für meine Geburstag habe ich mit allen Gäste gesprochen und ich habe gesagt , dass ich einen Hund als Geschenk wünsche .",
+   "trg": "Für meinen Geburstag habe ich mit allen Gästen gesprochen und ich habe gesagt , dass ich mir einen Hund als Geschenk wünsche .",
+   "learner": "Für meine Geburstag habe ich mit allen Gäste gesprochen und ich habe gesagt, dass ich einen Hund als Geschenk wünsche.",
+   "edits": [
+    {
+     "a": 1,
+     "e": 2,
+     "type": "R:DET:FORM",
+     "orig": "meine",
+     "cor": "meinen"
+    },
+    {
+     "a": 7,
+     "e": 8,
+     "type": "R:NOUN:FORM",
+     "orig": "Gäste",
+     "cor": "Gästen"
+    },
+    {
+     "a": 16,
+     "e": 16,
+     "type": "M:PRON",
+     "orig": "",
+     "cor": "mir"
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "gesprochen",
+    "habe",
+    "gesagt"
+   ]
+  },
+  {
+   "line": 1605,
+   "textId": "1071_0024768",
+   "level": "A2",
+   "cls": "no-error",
+   "src": "Ich habe eine Arbeit in Neuburg gefunden .",
+   "trg": "Ich habe eine Arbeit in Neuburg gefunden .",
+   "learner": "Ich habe eine Arbeit in Neuburg gefunden.",
+   "edits": [],
+   "goldPerfekt": [
+    "habe",
+    "gefunden"
+   ]
+  },
+  {
+   "line": 1608,
+   "textId": "1071_0024768",
+   "level": "A2",
+   "cls": "perfekt-error",
+   "src": "Ich habe in neue Schule finden .",
+   "trg": "Ich habe eine neue Schule gefunden .",
+   "learner": "Ich habe in neue Schule finden.",
+   "edits": [
+    {
+     "a": 2,
+     "e": 3,
+     "type": "R:OTHER",
+     "orig": "in",
+     "cor": "eine"
+    },
+    {
+     "a": 5,
+     "e": 6,
+     "type": "R:VERB:FORM",
+     "orig": "finden",
+     "cor": "gefunden"
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "gefunden"
+   ]
+  },
+  {
+   "line": 1639,
+   "textId": "1091_0000116",
+   "level": "B1",
+   "cls": "other-errors",
+   "src": "Ich habe eine Fahrkarte für einen Wochenendausflug gekauft , aber ich kann leider nicht fahren , weil ich ein Spielt habe .",
+   "trg": "Ich habe eine Fahrkarte für einen Wochenendausflug gekauft , aber ich kann leider nicht fahren , weil ich ein Spiel habe .",
+   "learner": "Ich habe eine Fahrkarte für einen Wochenendausflug gekauft, aber ich kann leider nicht fahren, weil ich ein Spielt habe.",
+   "edits": [
+    {
+     "a": 19,
+     "e": 20,
+     "type": "R:NOUN",
+     "orig": "Spielt",
+     "cor": "Spiel"
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "gekauft"
+   ]
+  },
+  {
+   "line": 1642,
+   "textId": "1091_0000116",
+   "level": "B1",
+   "cls": "other-errors",
+   "src": "Ich habe eine Fahrkarte für einen Wochenendausflug gekauft , um nichst . Glücklicherweise",
+   "trg": "Ich habe eine Fahrkarte für einen Wochenendausflug gekauft , um nichts . Glücklicherweise",
+   "learner": "Ich habe eine Fahrkarte für einen Wochenendausflug gekauft, um nichst. Glücklicherweise",
+   "edits": [
+    {
+     "a": 10,
+     "e": 11,
+     "type": "R:SPELL",
+     "orig": "nichst",
+     "cor": "nichts"
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "gekauft"
+   ]
+  },
+  {
+   "line": 1648,
+   "textId": "1091_0000015",
+   "level": "A2",
+   "cls": "no-error",
+   "src": "Liebe Julia , ich will nach Paris fahren , denn ich habe eine Fahrkarte für einen Wochenendausflug gekauft .",
+   "trg": "Liebe Julia , ich will nach Paris fahren , denn ich habe eine Fahrkarte für einen Wochenendausflug gekauft .",
+   "learner": "Liebe Julia, ich will nach Paris fahren, denn ich habe eine Fahrkarte für einen Wochenendausflug gekauft.",
+   "edits": [],
+   "goldPerfekt": [
+    "habe",
+    "gekauft"
+   ]
+  },
+  {
+   "line": 1657,
+   "textId": "1023_0101853",
+   "level": "B1",
+   "cls": "other-errors",
+   "src": "Sehr geehrte Damen und Herren , Ihre Anzeige im Internet habe ich gelesen und interessire mich sehr dafür .",
+   "trg": "Sehr geehrte Damen und Herren , Ihre Anzeige im Internet habe ich gelesen und interessiere mich sehr dafür .",
+   "learner": "Sehr geehrte Damen und Herren, Ihre Anzeige im Internet habe ich gelesen und interessire mich sehr dafür.",
+   "edits": [
+    {
+     "a": 14,
+     "e": 15,
+     "type": "R:SPELL",
+     "orig": "interessire",
+     "cor": "interessiere"
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "gelesen"
+   ]
+  },
+  {
+   "line": 1662,
+   "textId": "1023_0101853",
+   "level": "B1",
+   "cls": "no-error",
+   "src": "Nach meinem Schulabschluss habe ich Informatik studiert .",
+   "trg": "Nach meinem Schulabschluss habe ich Informatik studiert .",
+   "learner": "Nach meinem Schulabschluss habe ich Informatik studiert.",
+   "edits": [],
+   "goldPerfekt": [
+    "habe",
+    "studiert"
+   ]
+  },
+  {
+   "line": 1672,
+   "textId": "1061_0120359",
+   "level": "A2",
+   "cls": "other-errors",
+   "src": "gestern habe ich deine Brief bekommen .",
+   "trg": "gestern habe ich deinen Brief bekommen .",
+   "learner": "gestern habe ich deine Brief bekommen.",
+   "edits": [
+    {
+     "a": 3,
+     "e": 4,
+     "type": "R:DET:FORM",
+     "orig": "deine",
+     "cor": "deinen"
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "bekommen"
+   ]
+  },
+  {
+   "line": 1681,
+   "textId": "1061_0120359",
+   "level": "A2",
+   "cls": "other-errors",
+   "src": "Ich bin mit meine familie gefahren .",
+   "trg": "Ich bin mit meiner Familie gefahren .",
+   "learner": "Ich bin mit meine familie gefahren.",
+   "edits": [
+    {
+     "a": 3,
+     "e": 4,
+     "type": "R:DET:FORM",
+     "orig": "meine",
+     "cor": "meiner"
+    }
+   ],
+   "goldPerfekt": [
+    "bin",
+    "gefahren"
+   ]
+  },
+  {
+   "line": 1687,
+   "textId": "1061_1029120",
+   "level": "A2",
+   "cls": "perfekt-error",
+   "src": "Ich habe gefroht zu höre das du gut get und deine Familier auch , Und bei mir ist alles gut , mein Familie sind auch gut , Ich mache meine Geburtstag zu Hause alle meine Familei und meine Freund komme , Geburtstag ist von 3 Uhr und bist welkomme , hast du gefragt ob ich Tiere mögen , nicht alle Tiere möge ich , Katze und Hund gefällt mir gut , Ich wünsche mir zu meine Geburtstag ein Koch Buch weil koch ich gern , Silke bei dir komme ich zu besuch in zwei wochen .",
+   "trg": "Ich habe mich gefreut zu hören , dass es dir gut geht und deiner Familie auch . Und bei mir ist alles gut , meine Familie ist auch gut . Ich mache meinen Geburtstag zu Hause , meine Familie und alle meine Freunde kommen , Geburtstag ist ab 3 Uhr und du bist willkommen . Du hast gefragt , ob ich Tiere mag . Nicht alle Tiere mag ich , Katze und Hund gefällt mir gut . Ich wünsche mir zu meinem Geburtstag ein Kochbuch , weil ich koche gern . Silke , zu dir komme ich zu Besuch in zwei Wochen .",
+   "learner": "Ich habe gefroht zu höre das du gut get und deine Familier auch, Und bei mir ist alles gut, mein Familie sind auch gut, Ich mache meine Geburtstag zu Hause alle meine Familei und meine Freund komme, Geburtstag ist von 3 Uhr und bist welkomme, hast du gefragt ob ich Tiere mögen, nicht alle Tiere möge ich, Katze und Hund gefällt mir gut, Ich wünsche mir zu meine Geburtstag ein Koch Buch weil koch ich gern, Silke bei dir komme ich zu besuch in zwei wochen.",
+   "edits": [
+    {
+     "a": 2,
+     "e": 2,
+     "type": "M:PRON",
+     "orig": "",
+     "cor": "mich"
+    },
+    {
+     "a": 2,
+     "e": 3,
+     "type": "R:SPELL",
+     "orig": "gefroht",
+     "cor": "gefreut"
+    },
+    {
+     "a": 4,
+     "e": 5,
+     "type": "R:VERB:FORM",
+     "orig": "höre",
+     "cor": "hören"
+    },
+    {
+     "a": 5,
+     "e": 5,
+     "type": "M:SCONJ",
+     "orig": "",
+     "cor": "dass"
+    },
+    {
+     "a": 5,
+     "e": 6,
+     "type": "R:PRON",
+     "orig": "das",
+     "cor": "es"
+    },
+    {
+     "a": 6,
+     "e": 7,
+     "type": "R:PRON:FORM",
+     "orig": "du",
+     "cor": "dir"
+    },
+    {
+     "a": 8,
+     "e": 9,
+     "type": "R:SPELL",
+     "orig": "get",
+     "cor": "geht"
+    },
+    {
+     "a": 10,
+     "e": 11,
+     "type": "R:DET:FORM",
+     "orig": "deine",
+     "cor": "deiner"
+    },
+    {
+     "a": 11,
+     "e": 12,
+     "type": "R:SPELL",
+     "orig": "Familier",
+     "cor": "Familie"
+    },
+    {
+     "a": 21,
+     "e": 22,
+     "type": "R:DET:FORM",
+     "orig": "mein",
+     "cor": "meine"
+    },
+    {
+     "a": 23,
+     "e": 24,
+     "type": "R:AUX:FORM",
+     "orig": "sind",
+     "cor": "ist"
+    },
+    {
+     "a": 29,
+     "e": 30,
+     "type": "R:DET:FORM",
+     "orig": "meine",
+     "cor": "meinen"
+    },
+    {
+     "a": 33,
+     "e": 34,
+     "type": "R:OTHER",
+     "orig": "alle",
+     "cor": ","
+    },
+    {
+     "a": 35,
+     "e": 36,
+     "type": "R:SPELL",
+     "orig": "Familei",
+     "cor": "Familie"
+    },
+    {
+     "a": 37,
+     "e": 37,
+     "type": "M:DET",
+     "orig": "",
+     "cor": "alle"
+    },
+    {
+     "a": 38,
+     "e": 39,
+     "type": "R:NOUN:FORM",
+     "orig": "Freund",
+     "cor": "Freunde"
+    },
+    {
+     "a": 39,
+     "e": 40,
+     "type": "R:VERB:FORM",
+     "orig": "komme",
+     "cor": "kommen"
+    },
+    {
+     "a": 43,
+     "e": 44,
+     "type": "R:ADP",
+     "orig": "von",
+     "cor": "ab"
+    },
+    {
+     "a": 47,
+     "e": 47,
+     "type": "M:PRON",
+     "orig": "",
+     "cor": "du"
+    },
+    {
+     "a": 48,
+     "e": 49,
+     "type": "R:SPELL",
+     "orig": "welkomme",
+     "cor": "willkommen"
+    },
+    {
+     "a": 50,
+     "e": 52,
+     "type": "R:WO",
+     "orig": "hast du",
+     "cor": "Du hast"
+    },
+    {
+     "a": 56,
+     "e": 57,
+     "type": "R:AUX:FORM",
+     "orig": "mögen",
+     "cor": "mag"
+    },
+    {
+     "a": 61,
+     "e": 62,
+     "type": "R:AUX:FORM",
+     "orig": "möge",
+     "cor": "mag"
+    },
+    {
+     "a": 75,
+     "e": 76,
+     "type": "R:DET:FORM",
+     "orig": "meine",
+     "cor": "meinem"
+    },
+    {
+     "a": 78,
+     "e": 80,
+     "type": "R:ORTH",
+     "orig": "Koch Buch",
+     "cor": "Kochbuch"
+    },
+    {
+     "a": 81,
+     "e": 82,
+     "type": "U:ADJ",
+     "orig": "koch",
+     "cor": ""
+    },
+    {
+     "a": 83,
+     "e": 83,
+     "type": "M:VERB",
+     "orig": "",
+     "cor": "koche"
+    },
+    {
+     "a": 84,
+     "e": 86,
+     "type": "R:WO",
+     "orig": ", Silke",
+     "cor": "Silke ,"
+    },
+    {
+     "a": 86,
+     "e": 87,
+     "type": "R:ADP",
+     "orig": "bei",
+     "cor": "zu"
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "gefreut",
+    "hast",
+    "gefragt",
+    "gefällt"
+   ]
+  },
+  {
+   "line": 1730,
+   "textId": "1061_0120484",
+   "level": "B1",
+   "cls": "perfekt-error",
+   "src": "Die Silvester nacht habe ich nach Mexiko geflogen und mit meine Familie viel Spaß haben .",
+   "trg": "Die Silvesternacht bin ich nach Mexiko geflogen und habe mit meiner Familie viel Spaß gehabt .",
+   "learner": "Die Silvester nacht habe ich nach Mexiko geflogen und mit meine Familie viel Spaß haben.",
+   "edits": [
+    {
+     "a": 1,
+     "e": 3,
+     "type": "R:ORTH",
+     "orig": "Silvester nacht",
+     "cor": "Silvesternacht"
+    },
+    {
+     "a": 3,
+     "e": 4,
+     "type": "R:AUX",
+     "orig": "habe",
+     "cor": "bin"
+    },
+    {
+     "a": 9,
+     "e": 9,
+     "type": "M:AUX",
+     "orig": "",
+     "cor": "habe"
+    },
+    {
+     "a": 10,
+     "e": 11,
+     "type": "R:DET:FORM",
+     "orig": "meine",
+     "cor": "meiner"
+    },
+    {
+     "a": 14,
+     "e": 15,
+     "type": "R:AUX:FORM",
+     "orig": "haben",
+     "cor": "gehabt"
+    }
+   ],
+   "goldPerfekt": [
+    "bin",
+    "geflogen",
+    "habe",
+    "gehabt"
+   ]
+  },
+  {
+   "line": 1731,
+   "textId": "1061_0120484",
+   "level": "B1",
+   "cls": "other-errors",
+   "src": "Mein Bruder und ich haben vielen spielen gespielt .",
+   "trg": "Mein Bruder und ich haben viele Spiele gespielt .",
+   "learner": "Mein Bruder und ich haben vielen spielen gespielt.",
+   "edits": [
+    {
+     "a": 5,
+     "e": 6,
+     "type": "R:MORPH",
+     "orig": "vielen",
+     "cor": "viele"
+    },
+    {
+     "a": 6,
+     "e": 7,
+     "type": "R:MORPH",
+     "orig": "spielen",
+     "cor": "Spiele"
+    }
+   ],
+   "goldPerfekt": [
+    "haben",
+    "gespielt"
+   ]
+  },
+  {
+   "line": 1732,
+   "textId": "1061_0120484",
+   "level": "B1",
+   "cls": "perfekt-error",
+   "src": "Diese Sommer haben wir frei für deine besucht .",
+   "trg": "Diesen Sommer haben wir frei für deinen Besuch .",
+   "learner": "Diese Sommer haben wir frei für deine besucht.",
+   "edits": [
+    {
+     "a": 0,
+     "e": 1,
+     "type": "R:DET:FORM",
+     "orig": "Diese",
+     "cor": "Diesen"
+    },
+    {
+     "a": 6,
+     "e": 7,
+     "type": "R:MORPH",
+     "orig": "deine",
+     "cor": "deinen"
+    },
+    {
+     "a": 7,
+     "e": 8,
+     "type": "R:OTHER",
+     "orig": "besucht",
+     "cor": "Besuch"
+    }
+   ],
+   "goldPerfekt": [],
+   "handNote": "the gold replaces the learner's Perfekt with a noun (\"für deinen Besuch\"), so detection is judged by hand"
+  },
+  {
+   "line": 1735,
+   "textId": "1061_0120484",
+   "level": "B1",
+   "cls": "perfekt-error",
+   "src": "Ich habe dich nicht erzählen dass ich eine neue Arbeit gefunden habe !",
+   "trg": "Ich habe dir nicht erzählt , dass ich eine neue Arbeit gefunden habe !",
+   "learner": "Ich habe dich nicht erzählen dass ich eine neue Arbeit gefunden habe!",
+   "edits": [
+    {
+     "a": 2,
+     "e": 3,
+     "type": "R:PRON:FORM",
+     "orig": "dich",
+     "cor": "dir"
+    },
+    {
+     "a": 4,
+     "e": 5,
+     "type": "R:VERB:FORM",
+     "orig": "erzählen",
+     "cor": "erzählt"
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "erzählt",
+    "gefunden",
+    "habe"
+   ]
+  },
+  {
+   "line": 1742,
+   "textId": "1071_0024758",
+   "level": "B1",
+   "cls": "perfekt-error",
+   "src": "Also , habe ich eine Arbeit in Neuburg gefunden und am 15.07.2012",
+   "trg": "Also , ich habe eine Arbeit in Neuburg gefunden und am 15.07.2012",
+   "learner": "Also, habe ich eine Arbeit in Neuburg gefunden und am 15.07.2012",
+   "edits": [
+    {
+     "a": 2,
+     "e": 4,
+     "type": "R:WO",
+     "orig": "habe ich",
+     "cor": "ich habe"
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "gefunden"
+   ]
+  },
+  {
+   "line": 1788,
+   "textId": "1071_0248332",
+   "level": "B1",
+   "cls": "other-errors",
+   "src": "Lieber Ingo , ich habe eine Arbeit in Neuburg gefunden und ich begine von 1 Juli 2012 .",
+   "trg": "Lieber Ingo , ich habe eine Arbeit in Neuburg gefunden und ich beginne am 1 . Juli 2012 .",
+   "learner": "Lieber Ingo, ich habe eine Arbeit in Neuburg gefunden und ich begine von 1 Juli 2012.",
+   "edits": [
+    {
+     "a": 12,
+     "e": 13,
+     "type": "R:SPELL",
+     "orig": "begine",
+     "cor": "beginne"
+    },
+    {
+     "a": 13,
+     "e": 14,
+     "type": "R:ADP",
+     "orig": "von",
+     "cor": "am"
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "gefunden"
+   ]
+  },
+  {
+   "line": 1798,
+   "textId": "1061_0120858",
+   "level": "B1",
+   "cls": "other-errors",
+   "src": "Es war sehr schön , wenn ich dir letztemal besucht habe .",
+   "trg": "Es war sehr schön , als ich dich letztes Mal besucht habe .",
+   "learner": "Es war sehr schön, wenn ich dir letztemal besucht habe.",
+   "edits": [
+    {
+     "a": 5,
+     "e": 6,
+     "type": "R:SCONJ",
+     "orig": "wenn",
+     "cor": "als"
+    },
+    {
+     "a": 7,
+     "e": 8,
+     "type": "R:PRON:FORM",
+     "orig": "dir",
+     "cor": "dich"
+    },
+    {
+     "a": 8,
+     "e": 9,
+     "type": "R:SPELL",
+     "orig": "letztemal",
+     "cor": "letztes"
+    },
+    {
+     "a": 9,
+     "e": 9,
+     "type": "M:NOUN",
+     "orig": "",
+     "cor": "Mal"
+    }
+   ],
+   "goldPerfekt": [
+    "besucht",
+    "habe"
+   ],
+   "autoCls": "perfekt-error",
+   "handNote": "\"besucht habe\" is right; the edits are wenn -> als, dir -> dich, letztes Mal"
+  },
+  {
+   "line": 1818,
+   "textId": "1061_0120488",
+   "level": "B1",
+   "cls": "no-error",
+   "src": "Die Silvesternacht haben wir sehr schön verbracht .",
+   "trg": "Die Silvesternacht haben wir sehr schön verbracht .",
+   "learner": "Die Silvesternacht haben wir sehr schön verbracht.",
+   "edits": [],
+   "goldPerfekt": [
+    "haben",
+    "verbracht"
+   ]
+  },
+  {
+   "line": 1819,
+   "textId": "1061_0120488",
+   "level": "B1",
+   "cls": "perfekt-error",
+   "src": "Ganze Famillie zusamen gekocht , gegessen un gefaiert .",
+   "trg": "ganze Famillie hat zusammen gekocht , gegessen und gefeiert .",
+   "learner": "Ganze Famillie zusamen gekocht, gegessen un gefaiert.",
+   "edits": [
+    {
+     "a": 2,
+     "e": 2,
+     "type": "M:AUX",
+     "orig": "",
+     "cor": "hat"
+    },
+    {
+     "a": 2,
+     "e": 3,
+     "type": "R:SPELL",
+     "orig": "zusamen",
+     "cor": "zusammen"
+    },
+    {
+     "a": 6,
+     "e": 7,
+     "type": "R:SPELL",
+     "orig": "un",
+     "cor": "und"
+    },
+    {
+     "a": 7,
+     "e": 8,
+     "type": "R:SPELL",
+     "orig": "gefaiert",
+     "cor": "gefeiert"
+    }
+   ],
+   "goldPerfekt": [
+    "hat",
+    "gekocht",
+    "gegessen",
+    "gefeiert"
+   ]
+  },
+  {
+   "line": 1825,
+   "textId": "1061_0120488",
+   "level": "B1",
+   "cls": "other-errors",
+   "src": "Wir haben schon lang nicht gesehen .",
+   "trg": "Wir haben uns schon lang nicht gesehen .",
+   "learner": "Wir haben schon lang nicht gesehen.",
+   "edits": [
+    {
+     "a": 2,
+     "e": 2,
+     "type": "M:PRON",
+     "orig": "",
+     "cor": "uns"
+    }
+   ],
+   "goldPerfekt": [
+    "haben",
+    "gesehen"
+   ]
+  },
+  {
+   "line": 1870,
+   "textId": "1061_0120455",
+   "level": "B1",
+   "cls": "other-errors",
+   "src": "An Silvester habe ich verschiedene gekocht .",
+   "trg": "An Silvester habe ich Verschiedenes gekocht .",
+   "learner": "An Silvester habe ich verschiedene gekocht.",
+   "edits": [
+    {
+     "a": 4,
+     "e": 5,
+     "type": "R:MORPH",
+     "orig": "verschiedene",
+     "cor": "Verschiedenes"
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "gekocht"
+   ]
+  },
+  {
+   "line": 1871,
+   "textId": "1061_0120455",
+   "level": "B1",
+   "cls": "perfekt-error",
+   "src": "Ich werde gegesen und getrunken Rotwein .",
+   "trg": "Ich habe gegessen und Rotwein getrunken .",
+   "learner": "Ich werde gegesen und getrunken Rotwein.",
+   "edits": [
+    {
+     "a": 1,
+     "e": 2,
+     "type": "R:AUX",
+     "orig": "werde",
+     "cor": "habe"
+    },
+    {
+     "a": 2,
+     "e": 3,
+     "type": "R:SPELL",
+     "orig": "gegesen",
+     "cor": "gegessen"
+    },
+    {
+     "a": 4,
+     "e": 6,
+     "type": "R:WO",
+     "orig": "getrunken Rotwein",
+     "cor": "Rotwein getrunken"
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "gegessen",
+    "getrunken"
+   ]
+  },
+  {
+   "line": 1872,
+   "textId": "1061_0120455",
+   "level": "B1",
+   "cls": "other-errors",
+   "src": "Später sind wir auch dann in die Bahnhofsstraße gegangen und haben wir das Feuerwerk angesehen .",
+   "trg": "Später sind wir dann auch in die Bahnhofsstraße gegangen und haben das Feuerwerk angesehen .",
+   "learner": "Später sind wir auch dann in die Bahnhofsstraße gegangen und haben wir das Feuerwerk angesehen.",
+   "edits": [
+    {
+     "a": 3,
+     "e": 5,
+     "type": "R:WO",
+     "orig": "auch dann",
+     "cor": "dann auch"
+    },
+    {
+     "a": 11,
+     "e": 12,
+     "type": "U:PRON",
+     "orig": "wir",
+     "cor": ""
+    }
+   ],
+   "goldPerfekt": [
+    "sind",
+    "gegangen",
+    "haben",
+    "angesehen"
+   ]
+  },
+  {
+   "line": 1897,
+   "textId": "1071_0024871",
+   "level": "A2",
+   "cls": "no-error",
+   "src": "Du bist jetzt Vater geworden .",
+   "trg": "Du bist jetzt Vater geworden .",
+   "learner": "Du bist jetzt Vater geworden.",
+   "edits": [],
+   "goldPerfekt": [
+    "bist",
+    "geworden"
+   ]
+  },
+  {
+   "line": 1898,
+   "textId": "1071_0024871",
+   "level": "A2",
+   "cls": "perfekt-error",
+   "src": "Wann hat des Babys geboren ?",
+   "trg": "Wann ist das Baby geboren ?",
+   "learner": "Wann hat des Babys geboren?",
+   "edits": [
+    {
+     "a": 1,
+     "e": 2,
+     "type": "R:AUX",
+     "orig": "hat",
+     "cor": "ist"
+    },
+    {
+     "a": 2,
+     "e": 3,
+     "type": "R:DET:FORM",
+     "orig": "des",
+     "cor": "das"
+    },
+    {
+     "a": 3,
+     "e": 4,
+     "type": "R:NOUN:FORM",
+     "orig": "Babys",
+     "cor": "Baby"
+    }
+   ],
+   "goldPerfekt": [
+    "ist",
+    "geboren"
+   ]
+  },
+  {
+   "line": 1926,
+   "textId": "1071_0024711",
+   "level": "A2",
+   "cls": "perfekt-error",
+   "src": "Sie brauchts eine wohnung for die nexte monate , vielleicht haben sie gehört auf ein Größe wohnung für sie ... Danke für die Hilfe ! ! ! Viele Großße Tobias",
+   "trg": "Sie braucht eine Wohnung für die nächsten Monate , vielleicht haben sie von einer großen Wohnung für sie gehört ? Danke für die Hilfe ! ! ! Viele Grüße Tobias",
+   "learner": "Sie brauchts eine wohnung for die nexte monate, vielleicht haben sie gehört auf ein Größe wohnung für sie... Danke für die Hilfe!!! Viele Großße Tobias",
+   "edits": [
+    {
+     "a": 1,
+     "e": 2,
+     "type": "R:SPELL",
+     "orig": "brauchts",
+     "cor": "braucht"
+    },
+    {
+     "a": 4,
+     "e": 5,
+     "type": "R:SPELL",
+     "orig": "for",
+     "cor": "für"
+    },
+    {
+     "a": 6,
+     "e": 7,
+     "type": "R:ADJ",
+     "orig": "nexte",
+     "cor": "nächsten"
+    },
+    {
+     "a": 12,
+     "e": 14,
+     "type": "R:OTHER",
+     "orig": "gehört auf",
+     "cor": "von"
+    },
+    {
+     "a": 14,
+     "e": 15,
+     "type": "R:DET:FORM",
+     "orig": "ein",
+     "cor": "einer"
+    },
+    {
+     "a": 15,
+     "e": 17,
+     "type": "R:MORPH",
+     "orig": "Größe wohnung",
+     "cor": "großen Wohnung"
+    },
+    {
+     "a": 19,
+     "e": 20,
+     "type": "R:OTHER",
+     "orig": "...",
+     "cor": "gehört ?"
+    },
+    {
+     "a": 28,
+     "e": 29,
+     "type": "R:SPELL",
+     "orig": "Großße",
+     "cor": "Grüße"
+    }
+   ],
+   "goldPerfekt": [
+    "haben",
+    "gehört"
+   ]
+  },
+  {
+   "line": 1985,
+   "textId": "1061_0120355",
+   "level": "A2",
+   "cls": "perfekt-error",
+   "src": "Also ich gerne deinem Sohn eine Katze geschenkt , uns geht es ganz gut .",
+   "trg": "Also ich habe deinem Sohn gerne eine Katze geschenkt , uns geht es ganz gut .",
+   "learner": "Also ich gerne deinem Sohn eine Katze geschenkt, uns geht es ganz gut.",
+   "edits": [
+    {
+     "a": 2,
+     "e": 3,
+     "type": "R:OTHER",
+     "orig": "gerne",
+     "cor": "habe"
+    },
+    {
+     "a": 5,
+     "e": 5,
+     "type": "M:ADV",
+     "orig": "",
+     "cor": "gerne"
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "geschenkt"
+   ]
+  },
+  {
+   "line": 1990,
+   "textId": "1023_0101904",
+   "level": "B1",
+   "cls": "other-errors",
+   "src": "März 2010 habe ich mit dem grossen Interesse in der Zeitung ( Bund ) Ihre Anzeigen gelesen .",
+   "trg": "März 2010 habe ich mit großem Interesse in der Zeitung ( Bund ) Ihre Anzeigen gelesen ,",
+   "learner": "März 2010 habe ich mit dem grossen Interesse in der Zeitung (Bund) Ihre Anzeigen gelesen.",
+   "edits": [
+    {
+     "a": 5,
+     "e": 7,
+     "type": "R:OTHER",
+     "orig": "dem grossen",
+     "cor": "großem"
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "gelesen"
+   ]
+  },
+  {
+   "line": 1996,
+   "textId": "1023_0101904",
+   "level": "B1",
+   "cls": "perfekt-error",
+   "src": "In mein Land habe ich matur abgeschloss in Deitellhandfachfrau .",
+   "trg": "In meinem Land habe ich die Matura abgeschlossen als Detailhandelsfachfrau .",
+   "learner": "In mein Land habe ich matur abgeschloss in Deitellhandfachfrau.",
+   "edits": [
+    {
+     "a": 1,
+     "e": 2,
+     "type": "R:DET:FORM",
+     "orig": "mein",
+     "cor": "meinem"
+    },
+    {
+     "a": 5,
+     "e": 6,
+     "type": "R:OTHER",
+     "orig": "matur",
+     "cor": "die Matura"
+    },
+    {
+     "a": 6,
+     "e": 7,
+     "type": "R:SPELL",
+     "orig": "abgeschloss",
+     "cor": "abgeschlossen"
+    },
+    {
+     "a": 7,
+     "e": 8,
+     "type": "R:ADP",
+     "orig": "in",
+     "cor": "als"
+    },
+    {
+     "a": 8,
+     "e": 9,
+     "type": "R:SPELL",
+     "orig": "Deitellhandfachfrau",
+     "cor": "Detailhandelsfachfrau"
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "abgeschlossen"
+   ]
+  },
+  {
+   "line": 1997,
+   "textId": "1023_0101904",
+   "level": "B1",
+   "cls": "other-errors",
+   "src": "ich arbeit gern in diese Branche , hier in der Schweiz habe ich bei Fust zwei Jahre gearbeitet .",
+   "trg": "Ich arbeite gern in dieser Branche , hier in der Schweiz habe ich bei Fust zwei Jahre gearbeitet ,",
+   "learner": "ich arbeit gern in diese Branche, hier in der Schweiz habe ich bei Fust zwei Jahre gearbeitet.",
+   "edits": [
+    {
+     "a": 1,
+     "e": 2,
+     "type": "R:MORPH",
+     "orig": "arbeit",
+     "cor": "arbeite"
+    },
+    {
+     "a": 4,
+     "e": 5,
+     "type": "R:DET:FORM",
+     "orig": "diese",
+     "cor": "dieser"
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "gearbeitet"
+   ]
+  },
+  {
+   "line": 2005,
+   "textId": "1071_0024808",
+   "level": "A2",
+   "cls": "other-errors",
+   "src": "Wie gehts dir , mir geht´s gut aber i habe eine Arbeiten in Neuburg gefunden .",
+   "trg": "Wie geht's dir ? Mir geht's gut , denn ich habe eine Arbeit in Neuburg gefunden .",
+   "learner": "Wie gehts dir, mir geht´s gut aber i habe eine Arbeiten in Neuburg gefunden.",
+   "edits": [
+    {
+     "a": 1,
+     "e": 2,
+     "type": "R:SPELL",
+     "orig": "gehts",
+     "cor": "geht's"
+    },
+    {
+     "a": 5,
+     "e": 6,
+     "type": "R:OTHER",
+     "orig": "geht´s",
+     "cor": "geht's"
+    },
+    {
+     "a": 7,
+     "e": 9,
+     "type": "R:OTHER",
+     "orig": "aber i",
+     "cor": ", denn ich"
+    },
+    {
+     "a": 11,
+     "e": 12,
+     "type": "R:MORPH",
+     "orig": "Arbeiten",
+     "cor": "Arbeit"
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "gefunden"
+   ]
+  },
+  {
+   "line": 2042,
+   "textId": "1061_0120485",
+   "level": "B1",
+   "cls": "perfekt-error",
+   "src": "Jettz hohe ich meine Arbeitserlaubniss bekommen .",
+   "trg": "Jetzt habe ich meine Arbeitserlaubnis bekommen .",
+   "learner": "Jettz hohe ich meine Arbeitserlaubniss bekommen.",
+   "edits": [
+    {
+     "a": 0,
+     "e": 1,
+     "type": "R:SPELL",
+     "orig": "Jettz",
+     "cor": "Jetzt"
+    },
+    {
+     "a": 1,
+     "e": 2,
+     "type": "R:OTHER",
+     "orig": "hohe",
+     "cor": "habe"
+    },
+    {
+     "a": 4,
+     "e": 5,
+     "type": "R:SPELL",
+     "orig": "Arbeitserlaubniss",
+     "cor": "Arbeitserlaubnis"
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "bekommen"
+   ]
+  },
+  {
+   "line": 2047,
+   "textId": "1061_0120485",
+   "level": "B1",
+   "cls": "no-error",
+   "src": "An Silvester habe ich viel Spaß gehabt .",
+   "trg": "An Silvester habe ich viel Spaß gehabt .",
+   "learner": "An Silvester habe ich viel Spaß gehabt.",
+   "edits": [],
+   "goldPerfekt": [
+    "habe",
+    "gehabt"
+   ]
+  },
+  {
+   "line": 2048,
+   "textId": "1061_0120485",
+   "level": "B1",
+   "cls": "no-error",
+   "src": "Wir haben viel Feuerwerk angesehen , viel getrunken , viel getanzt , Silvester war sehr lustig .",
+   "trg": "Wir haben viel Feuerwerk angesehen , viel getrunken , viel getanzt , Silvester war sehr lustig .",
+   "learner": "Wir haben viel Feuerwerk angesehen, viel getrunken, viel getanzt, Silvester war sehr lustig.",
+   "edits": [],
+   "goldPerfekt": [
+    "haben",
+    "angesehen",
+    "getrunken",
+    "getanzt"
+   ]
+  },
+  {
+   "line": 2098,
+   "textId": "1071_0248323",
+   "level": "A2",
+   "cls": "perfekt-error",
+   "src": "Ich haben eine Arbeit in Neuburg gefundet , Ich beginnt 1st Juli .",
+   "trg": "Ich habe eine Arbeit in Neuburg gefunden . Ich beginne am 1 . Juli .",
+   "learner": "Ich haben eine Arbeit in Neuburg gefundet, Ich beginnt 1st Juli.",
+   "edits": [
+    {
+     "a": 1,
+     "e": 2,
+     "type": "R:AUX:FORM",
+     "orig": "haben",
+     "cor": "habe"
+    },
+    {
+     "a": 6,
+     "e": 7,
+     "type": "R:SPELL",
+     "orig": "gefundet",
+     "cor": "gefunden"
+    },
+    {
+     "a": 9,
+     "e": 10,
+     "type": "R:VERB:FORM",
+     "orig": "beginnt",
+     "cor": "beginne"
+    },
+    {
+     "a": 10,
+     "e": 11,
+     "type": "R:OTHER",
+     "orig": "1st",
+     "cor": "am 1 ."
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "gefunden"
+   ]
+  },
+  {
+   "line": 2105,
+   "textId": "1061_0120281",
+   "level": "A2",
+   "cls": "other-errors",
+   "src": "Heute habe ich meine Prüfung in Schule gemacht .",
+   "trg": "Heute habe ich meine Prüfung in der Schule gemacht .",
+   "learner": "Heute habe ich meine Prüfung in Schule gemacht.",
+   "edits": [
+    {
+     "a": 6,
+     "e": 6,
+     "type": "M:DET",
+     "orig": "",
+     "cor": "der"
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "gemacht"
+   ]
+  },
+  {
+   "line": 2106,
+   "textId": "1061_0120281",
+   "level": "A2",
+   "cls": "perfekt-error",
+   "src": "Ich bin so freue das du mich ein brief geschrieb hat .",
+   "trg": "Ich bin so froh , dass du mir einen Brief geschrieben hast .",
+   "learner": "Ich bin so freue das du mich ein brief geschrieb hat.",
+   "edits": [
+    {
+     "a": 3,
+     "e": 4,
+     "type": "R:OTHER",
+     "orig": "freue",
+     "cor": "froh ,"
+    },
+    {
+     "a": 4,
+     "e": 5,
+     "type": "R:OTHER",
+     "orig": "das",
+     "cor": "dass"
+    },
+    {
+     "a": 6,
+     "e": 7,
+     "type": "R:PRON:FORM",
+     "orig": "mich",
+     "cor": "mir"
+    },
+    {
+     "a": 7,
+     "e": 8,
+     "type": "R:DET:FORM",
+     "orig": "ein",
+     "cor": "einen"
+    },
+    {
+     "a": 9,
+     "e": 10,
+     "type": "R:SPELL",
+     "orig": "geschrieb",
+     "cor": "geschrieben"
+    },
+    {
+     "a": 10,
+     "e": 11,
+     "type": "R:AUX:FORM",
+     "orig": "hat",
+     "cor": "hast"
+    }
+   ],
+   "goldPerfekt": [
+    "geschrieben",
+    "hast"
+   ]
+  },
+  {
+   "line": 2107,
+   "textId": "1061_0120281",
+   "level": "A2",
+   "cls": "perfekt-error",
+   "src": "Im Sommer besuchte ich meine Tante in Frankreich und ich worde viele dinge bracten mit .",
+   "trg": "Im Sommer besuchte ich meine Tante in Frankreich und ich habe viele Dinge mitgebracht .",
+   "learner": "Im Sommer besuchte ich meine Tante in Frankreich und ich worde viele dinge bracten mit.",
+   "edits": [
+    {
+     "a": 10,
+     "e": 11,
+     "type": "R:AUX",
+     "orig": "worde",
+     "cor": "habe"
+    },
+    {
+     "a": 13,
+     "e": 15,
+     "type": "R:OTHER",
+     "orig": "bracten mit",
+     "cor": "mitgebracht"
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "mitgebracht"
+   ]
+  },
+  {
+   "line": 2108,
+   "textId": "1061_0120281",
+   "level": "A2",
+   "cls": "other-errors",
+   "src": "Meine Tante hat gesagt es ist ein shönen Land .",
+   "trg": "Meine Tante hat gesagt , es ist ein schönes Land .",
+   "learner": "Meine Tante hat gesagt es ist ein shönen Land.",
+   "edits": [
+    {
+     "a": 7,
+     "e": 8,
+     "type": "R:SPELL",
+     "orig": "shönen",
+     "cor": "schönes"
+    }
+   ],
+   "goldPerfekt": [
+    "hat",
+    "gesagt"
+   ]
+  },
+  {
+   "line": 2134,
+   "textId": "1091_0000171",
+   "level": "B1",
+   "cls": "other-errors",
+   "src": "Das was sie frißt habe ich alles früher gekauft .",
+   "trg": "Das , was sie frisst , habe ich alles früher gekauft .",
+   "learner": "Das was sie frißt habe ich alles früher gekauft.",
+   "edits": [
+    {
+     "a": 3,
+     "e": 4,
+     "type": "R:OTHER",
+     "orig": "frißt",
+     "cor": "frisst ,"
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "gekauft"
+   ]
+  },
+  {
+   "line": 2139,
+   "textId": "1061_0120356",
+   "level": "B1",
+   "cls": "perfekt-error",
+   "src": "28.02 2012 Libe Silke , schön dass du mir wieder geschreiben hast .",
+   "trg": "28.02 2012 Liebe Silke , schön , dass du mir wieder geschrieben hast .",
+   "learner": "28.02 2012 Libe Silke, schön dass du mir wieder geschreiben hast.",
+   "edits": [
+    {
+     "a": 2,
+     "e": 3,
+     "type": "R:SPELL",
+     "orig": "Libe",
+     "cor": "Liebe"
+    },
+    {
+     "a": 10,
+     "e": 11,
+     "type": "R:SPELL",
+     "orig": "geschreiben",
+     "cor": "geschrieben"
+    }
+   ],
+   "goldPerfekt": [
+    "geschrieben",
+    "hast"
+   ]
+  },
+  {
+   "line": 2143,
+   "textId": "1061_0120356",
+   "level": "B1",
+   "cls": "other-errors",
+   "src": "Ich habe eingentlich eine Stelle im Supermarkt bekommen , dann mit Geld keine Probleme mehr habe .",
+   "trg": "Ich habe eigentlich eine Stelle im Supermarkt bekommen , dann werde ich mit dem Geld keine Probleme mehr haben .",
+   "learner": "Ich habe eingentlich eine Stelle im Supermarkt bekommen, dann mit Geld keine Probleme mehr habe.",
+   "edits": [
+    {
+     "a": 2,
+     "e": 3,
+     "type": "R:SPELL",
+     "orig": "eingentlich",
+     "cor": "eigentlich"
+    },
+    {
+     "a": 10,
+     "e": 10,
+     "type": "M:AUX",
+     "orig": "",
+     "cor": "werde"
+    },
+    {
+     "a": 10,
+     "e": 10,
+     "type": "M:PRON",
+     "orig": "",
+     "cor": "ich"
+    },
+    {
+     "a": 11,
+     "e": 11,
+     "type": "M:DET",
+     "orig": "",
+     "cor": "dem"
+    },
+    {
+     "a": 15,
+     "e": 16,
+     "type": "R:AUX:FORM",
+     "orig": "habe",
+     "cor": "haben"
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "bekommen"
+   ],
+   "autoCls": "perfekt-error",
+   "handNote": "\"habe ... bekommen\" is right; the edits are in the second clause (future with werde)"
+  },
+  {
+   "line": 2149,
+   "textId": "1061_0120333",
+   "level": "B1",
+   "cls": "no-error",
+   "src": "Liebe Silke , es freut mich , dass du mir geschrieben hast , ich finde das nett wie immer .",
+   "trg": "Liebe Silke , es freut mich , dass du mir geschrieben hast , ich finde das nett wie immer .",
+   "learner": "Liebe Silke, es freut mich, dass du mir geschrieben hast, ich finde das nett wie immer.",
+   "edits": [],
+   "goldPerfekt": [
+    "geschrieben",
+    "hast"
+   ]
+  },
+  {
+   "line": 2169,
+   "textId": "1091_0000155",
+   "level": "B1",
+   "cls": "perfekt-error",
+   "src": "Bevor er ist gestorben .",
+   "trg": "Bevor er gestorben ist .",
+   "learner": "Bevor er ist gestorben.",
+   "edits": [
+    {
+     "a": 2,
+     "e": 4,
+     "type": "R:WO",
+     "orig": "ist gestorben",
+     "cor": "gestorben ist"
+    }
+   ],
+   "goldPerfekt": [
+    "gestorben",
+    "ist"
+   ]
+  },
+  {
+   "line": 2176,
+   "textId": "1023_0109026",
+   "level": "B1",
+   "cls": "perfekt-error",
+   "src": "Sehr geehrte Damen und Harren , letze Monat habe ich ein Au-pair Agentur Schultz & Partner nach Deutschland bewerbt .",
+   "trg": "Sehr geehrte Damen und Herren , letzten Monat habe ich mich als ein Au-pair bei der Agentur Schultz & Partner nach Deutschland beworben .",
+   "learner": "Sehr geehrte Damen und Harren, letze Monat habe ich ein Au-pair Agentur Schultz & Partner nach Deutschland bewerbt.",
+   "edits": [
+    {
+     "a": 4,
+     "e": 5,
+     "type": "R:NOUN",
+     "orig": "Harren",
+     "cor": "Herren"
+    },
+    {
+     "a": 6,
+     "e": 7,
+     "type": "R:SPELL",
+     "orig": "letze",
+     "cor": "letzten"
+    },
+    {
+     "a": 10,
+     "e": 10,
+     "type": "M:PRON",
+     "orig": "",
+     "cor": "mich"
+    },
+    {
+     "a": 10,
+     "e": 10,
+     "type": "M:ADP",
+     "orig": "",
+     "cor": "als"
+    },
+    {
+     "a": 12,
+     "e": 12,
+     "type": "M:ADP",
+     "orig": "",
+     "cor": "bei"
+    },
+    {
+     "a": 12,
+     "e": 12,
+     "type": "M:DET",
+     "orig": "",
+     "cor": "der"
+    },
+    {
+     "a": 18,
+     "e": 19,
+     "type": "R:VERB:FORM",
+     "orig": "bewerbt",
+     "cor": "beworben"
+    }
+   ],
+   "goldPerfekt": []
+  },
+  {
+   "line": 2177,
+   "textId": "1023_0109026",
+   "level": "B1",
+   "cls": "perfekt-error",
+   "src": "Leider ich möchte mich sagen , dass ich unzufrieden bin , weil ich nach Deutschland bekommt , finde mich in ein Gastfamilie das sind in ein sehr klein Haus wohnt und weitwig von die Stadt das ich wohnen möchte .",
+   "trg": "Leider möchte ich sagen , dass ich unzufrieden bin , weil ich nach Deutschland gekommen bin . Ich befinde mich in einer Gastfamilie , die in einem sehr kleinen Haus wohnt und weit weg von der Stadt , in der ich wohnen möchte .",
+   "learner": "Leider ich möchte mich sagen, dass ich unzufrieden bin, weil ich nach Deutschland bekommt, finde mich in ein Gastfamilie das sind in ein sehr klein Haus wohnt und weitwig von die Stadt das ich wohnen möchte.",
+   "edits": [
+    {
+     "a": 1,
+     "e": 2,
+     "type": "U:PRON",
+     "orig": "ich",
+     "cor": ""
+    },
+    {
+     "a": 3,
+     "e": 4,
+     "type": "R:PRON:FORM",
+     "orig": "mich",
+     "cor": "ich"
+    },
+    {
+     "a": 15,
+     "e": 17,
+     "type": "R:OTHER",
+     "orig": "bekommt ,",
+     "cor": "gekommen bin . Ich"
+    },
+    {
+     "a": 17,
+     "e": 18,
+     "type": "R:VERB",
+     "orig": "finde",
+     "cor": "befinde"
+    },
+    {
+     "a": 20,
+     "e": 21,
+     "type": "R:DET:FORM",
+     "orig": "ein",
+     "cor": "einer"
+    },
+    {
+     "a": 22,
+     "e": 23,
+     "type": "R:PRON:FORM",
+     "orig": "das",
+     "cor": "die"
+    },
+    {
+     "a": 23,
+     "e": 24,
+     "type": "U:AUX",
+     "orig": "sind",
+     "cor": ""
+    },
+    {
+     "a": 25,
+     "e": 26,
+     "type": "R:DET:FORM",
+     "orig": "ein",
+     "cor": "einem"
+    },
+    {
+     "a": 27,
+     "e": 28,
+     "type": "R:ADJ:FORM",
+     "orig": "klein",
+     "cor": "kleinen"
+    },
+    {
+     "a": 31,
+     "e": 32,
+     "type": "R:OTHER",
+     "orig": "weitwig",
+     "cor": "weit weg"
+    },
+    {
+     "a": 33,
+     "e": 34,
+     "type": "R:DET:FORM",
+     "orig": "die",
+     "cor": "der"
+    },
+    {
+     "a": 35,
+     "e": 35,
+     "type": "M:OTHER",
+     "orig": "",
+     "cor": ", in"
+    },
+    {
+     "a": 35,
+     "e": 36,
+     "type": "R:MORPH",
+     "orig": "das",
+     "cor": "der"
+    }
+   ],
+   "goldPerfekt": [
+    "gekommen",
+    "bin"
+   ]
+  },
+  {
+   "line": 2178,
+   "textId": "1023_0109026",
+   "level": "B1",
+   "cls": "other-errors",
+   "src": "Zeit ich Angemeldet habe ich schon klär , dass ich in des Zentrum wohne informiert möchte ! ! Die familie sind sehr nett aber sie sind in klein Haus wohnen .",
+   "trg": "Seit ich mich angemeldet habe , kläre ich schon , dass ich in dem Zentrum wohnen möchte ! ! Die Familie ist sehr nett , aber sie wohnen in einem kleinen Haus .",
+   "learner": "Zeit ich Angemeldet habe ich schon klär, dass ich in des Zentrum wohne informiert möchte!! Die familie sind sehr nett aber sie sind in klein Haus wohnen.",
+   "edits": [
+    {
+     "a": 0,
+     "e": 1,
+     "type": "R:OTHER",
+     "orig": "Zeit",
+     "cor": "Seit"
+    },
+    {
+     "a": 2,
+     "e": 2,
+     "type": "M:PRON",
+     "orig": "",
+     "cor": "mich"
+    },
+    {
+     "a": 4,
+     "e": 4,
+     "type": "M:OTHER",
+     "orig": "",
+     "cor": ", kläre"
+    },
+    {
+     "a": 6,
+     "e": 7,
+     "type": "U:ADJ",
+     "orig": "klär",
+     "cor": ""
+    },
+    {
+     "a": 11,
+     "e": 12,
+     "type": "R:DET:FORM",
+     "orig": "des",
+     "cor": "dem"
+    },
+    {
+     "a": 13,
+     "e": 14,
+     "type": "R:VERB:FORM",
+     "orig": "wohne",
+     "cor": "wohnen"
+    },
+    {
+     "a": 14,
+     "e": 15,
+     "type": "U:VERB",
+     "orig": "informiert",
+     "cor": ""
+    },
+    {
+     "a": 20,
+     "e": 21,
+     "type": "R:AUX:FORM",
+     "orig": "sind",
+     "cor": "ist"
+    },
+    {
+     "a": 25,
+     "e": 26,
+     "type": "R:OTHER",
+     "orig": "sind",
+     "cor": "wohnen"
+    },
+    {
+     "a": 27,
+     "e": 27,
+     "type": "M:DET",
+     "orig": "",
+     "cor": "einem"
+    },
+    {
+     "a": 27,
+     "e": 28,
+     "type": "R:ADJ:FORM",
+     "orig": "klein",
+     "cor": "kleinen"
+    },
+    {
+     "a": 29,
+     "e": 30,
+     "type": "U:VERB",
+     "orig": "wohnen",
+     "cor": ""
+    }
+   ],
+   "goldPerfekt": [
+    "angemeldet",
+    "habe"
+   ],
+   "autoCls": "perfekt-error",
+   "handNote": "\"angemeldet habe\" is right apart from the missing reflexive \"mich\"; the deleted \"informiert\" is not part of a Perfekt"
+  },
+  {
+   "line": 2180,
+   "textId": "1023_0109026",
+   "level": "B1",
+   "cls": "perfekt-error",
+   "src": "Die andre Problem war ich zu lange auf die Chonce gewartet .",
+   "trg": "Das andere Problem war , dass ich zu lange auf die Chance gewartet habe .",
+   "learner": "Die andre Problem war ich zu lange auf die Chonce gewartet.",
+   "edits": [
+    {
+     "a": 0,
+     "e": 1,
+     "type": "R:DET:FORM",
+     "orig": "Die",
+     "cor": "Das"
+    },
+    {
+     "a": 1,
+     "e": 2,
+     "type": "R:ADJ",
+     "orig": "andre",
+     "cor": "andere"
+    },
+    {
+     "a": 4,
+     "e": 4,
+     "type": "M:SCONJ",
+     "orig": "",
+     "cor": "dass"
+    },
+    {
+     "a": 9,
+     "e": 10,
+     "type": "R:SPELL",
+     "orig": "Chonce",
+     "cor": "Chance"
+    },
+    {
+     "a": 11,
+     "e": 11,
+     "type": "M:AUX",
+     "orig": "",
+     "cor": "habe"
+    }
+   ],
+   "goldPerfekt": [
+    "gewartet",
+    "habe"
+   ]
+  },
+  {
+   "line": 2181,
+   "textId": "1023_0109026",
+   "level": "B1",
+   "cls": "other-errors",
+   "src": "Sie haben gesagt , dass Ihre Ferma günstige sonst ich finde es sehr teuere .",
+   "trg": "Sie haben gesagt , dass Ihre Firma günstig ist , sonst finde ich es sehr teuer",
+   "learner": "Sie haben gesagt, dass Ihre Ferma günstige sonst ich finde es sehr teuere.",
+   "edits": [
+    {
+     "a": 6,
+     "e": 7,
+     "type": "R:SPELL",
+     "orig": "Ferma",
+     "cor": "Firma"
+    },
+    {
+     "a": 7,
+     "e": 8,
+     "type": "R:MORPH",
+     "orig": "günstige",
+     "cor": "günstig"
+    },
+    {
+     "a": 8,
+     "e": 8,
+     "type": "M:AUX",
+     "orig": "",
+     "cor": "ist"
+    },
+    {
+     "a": 9,
+     "e": 11,
+     "type": "R:WO",
+     "orig": "ich finde",
+     "cor": "finde ich"
+    },
+    {
+     "a": 13,
+     "e": 14,
+     "type": "R:MORPH",
+     "orig": "teuere",
+     "cor": "teuer"
+    }
+   ],
+   "goldPerfekt": [
+    "haben",
+    "gesagt"
+   ],
+   "autoCls": "perfekt-error",
+   "handNote": "\"haben gesagt\" is right; the inserted \"ist\" is a copula"
+  },
+  {
+   "line": 2182,
+   "textId": "1023_0109026",
+   "level": "B1",
+   "cls": "perfekt-error",
+   "src": "für ich von service gehabt .",
+   "trg": "für das , was ich von dem Service gehabt habe .",
+   "learner": "für ich von service gehabt.",
+   "edits": [
+    {
+     "a": 1,
+     "e": 1,
+     "type": "M:PRON",
+     "orig": "",
+     "cor": "das"
+    },
+    {
+     "a": 1,
+     "e": 1,
+     "type": "M:PRON",
+     "orig": "",
+     "cor": "was"
+    },
+    {
+     "a": 3,
+     "e": 3,
+     "type": "M:DET",
+     "orig": "",
+     "cor": "dem"
+    },
+    {
+     "a": 5,
+     "e": 5,
+     "type": "M:AUX",
+     "orig": "",
+     "cor": "habe"
+    }
+   ],
+   "goldPerfekt": [
+    "gehabt",
+    "habe"
+   ]
+  },
+  {
+   "line": 2185,
+   "textId": "1023_0109026",
+   "level": "B1",
+   "cls": "perfekt-error",
+   "src": "Ich möchte Ihnen bitten , dass ich für diese Bewerbung viel gekostet , und ich möchte die Zahlung 500 € zurück habe .",
+   "trg": "Ich möchte Sie bitten , da ich für diese Bewerbung viel gekostet habe , und ich möchte die Zahlung , 500 € , zurück haben .",
+   "learner": "Ich möchte Ihnen bitten, dass ich für diese Bewerbung viel gekostet, und ich möchte die Zahlung 500 € zurück habe.",
+   "edits": [
+    {
+     "a": 2,
+     "e": 3,
+     "type": "R:PRON:FORM",
+     "orig": "Ihnen",
+     "cor": "Sie"
+    },
+    {
+     "a": 5,
+     "e": 6,
+     "type": "R:SCONJ",
+     "orig": "dass",
+     "cor": "da"
+    },
+    {
+     "a": 12,
+     "e": 12,
+     "type": "M:AUX",
+     "orig": "",
+     "cor": "habe"
+    },
+    {
+     "a": 21,
+     "e": 22,
+     "type": "R:AUX:FORM",
+     "orig": "habe",
+     "cor": "haben"
+    }
+   ],
+   "goldPerfekt": [
+    "gekostet",
+    "habe"
+   ]
+  },
+  {
+   "line": 2204,
+   "textId": "1061_0120482",
+   "level": "B1",
+   "cls": "perfekt-error",
+   "src": "Jetzt bin ich sehr glücklich , weil ich eine neue arbeite bekommen .",
+   "trg": "Jetzt bin ich sehr glücklich , weil ich eine neue Arbeit bekommen habe .",
+   "learner": "Jetzt bin ich sehr glücklich, weil ich eine neue arbeite bekommen.",
+   "edits": [
+    {
+     "a": 10,
+     "e": 11,
+     "type": "R:MORPH",
+     "orig": "arbeite",
+     "cor": "Arbeit"
+    },
+    {
+     "a": 12,
+     "e": 12,
+     "type": "M:AUX",
+     "orig": "",
+     "cor": "habe"
+    }
+   ],
+   "goldPerfekt": [
+    "bekommen",
+    "habe"
+   ]
+  },
+  {
+   "line": 2209,
+   "textId": "1061_0120482",
+   "level": "B1",
+   "cls": "perfekt-error",
+   "src": "Die Silvesternacht habe ich gekocht für meine Familie .",
+   "trg": "Die Silvesternacht habe ich für meine Familie gekocht .",
+   "learner": "Die Silvesternacht habe ich gekocht für meine Familie.",
+   "edits": [
+    {
+     "a": 4,
+     "e": 5,
+     "type": "U:VERB",
+     "orig": "gekocht",
+     "cor": ""
+    },
+    {
+     "a": 8,
+     "e": 8,
+     "type": "M:VERB",
+     "orig": "",
+     "cor": "gekocht"
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "gekocht"
+   ]
+  },
+  {
+   "line": 2210,
+   "textId": "1061_0120482",
+   "level": "B1",
+   "cls": "no-error",
+   "src": "Später sind wir ins Kino gegangen , dann nach hause zurück , Dann haben wir noch einmal zusammen gekocht .",
+   "trg": "Später sind wir ins Kino gegangen , dann nach Hause zurück . Dann haben wir noch einmal zusammen gekocht .",
+   "learner": "Später sind wir ins Kino gegangen, dann nach hause zurück, Dann haben wir noch einmal zusammen gekocht.",
+   "edits": [],
+   "goldPerfekt": [
+    "sind",
+    "gegangen",
+    "haben",
+    "gekocht"
+   ]
+  },
+  {
+   "line": 2212,
+   "textId": "1061_0120482",
+   "level": "B1",
+   "cls": "perfekt-error",
+   "src": "Uhr sind wir in die Stadt gegangen , wo wir uns das Feuerwerk angesehen .",
+   "trg": "Uhr sind wir in die Stadt gegangen , wo wir uns das Feuerwerk angesehen haben .",
+   "learner": "Uhr sind wir in die Stadt gegangen, wo wir uns das Feuerwerk angesehen.",
+   "edits": [
+    {
+     "a": 14,
+     "e": 14,
+     "type": "M:AUX",
+     "orig": "",
+     "cor": "haben"
+    }
+   ],
+   "goldPerfekt": [
+    "sind",
+    "gegangen",
+    "angesehen",
+    "haben"
+   ]
+  },
+  {
+   "line": 2266,
+   "textId": "1061_0120278",
+   "level": "B1",
+   "cls": "other-errors",
+   "src": "Das ist super Idee , weil ich dich viele Zeit nicht gesehen habe , und will ich gern Türkei zehehen .",
+   "trg": "Das ist eine super Idee , weil ich dich viel Zeit nicht gesehen habe und ich will gern die Türkei sehen .",
+   "learner": "Das ist super Idee, weil ich dich viele Zeit nicht gesehen habe, und will ich gern Türkei zehehen.",
+   "edits": [
+    {
+     "a": 2,
+     "e": 2,
+     "type": "M:DET",
+     "orig": "",
+     "cor": "eine"
+    },
+    {
+     "a": 8,
+     "e": 9,
+     "type": "R:DET:FORM",
+     "orig": "viele",
+     "cor": "viel"
+    },
+    {
+     "a": 15,
+     "e": 17,
+     "type": "R:WO",
+     "orig": "will ich",
+     "cor": "ich will"
+    },
+    {
+     "a": 18,
+     "e": 18,
+     "type": "M:DET",
+     "orig": "",
+     "cor": "die"
+    },
+    {
+     "a": 19,
+     "e": 20,
+     "type": "R:SPELL",
+     "orig": "zehehen",
+     "cor": "sehen"
+    }
+   ],
+   "goldPerfekt": [
+    "gesehen",
+    "habe"
+   ]
+  },
+  {
+   "line": 2275,
+   "textId": "1071_0024866",
+   "level": "B1",
+   "cls": "no-error",
+   "src": "Lieber Jens , was habe ich gestern gehört ?",
+   "trg": "Lieber Jens , was habe ich gestern gehört ?",
+   "learner": "Lieber Jens, was habe ich gestern gehört?",
+   "edits": [],
+   "goldPerfekt": [
+    "habe",
+    "gehört"
+   ]
+  },
+  {
+   "line": 2276,
+   "textId": "1071_0024866",
+   "level": "B1",
+   "cls": "no-error",
+   "src": "Du bist Vater geworden ! ! ! Oh , das ist SUPER , wunderbar , toll !",
+   "trg": "Du bist Vater geworden ! ! ! Oh , das ist SUPER , wunderbar , toll !",
+   "learner": "Du bist Vater geworden!!! Oh, das ist SUPER, wunderbar, toll!",
+   "edits": [],
+   "goldPerfekt": [
+    "bist",
+    "geworden"
+   ]
+  },
+  {
+   "line": 2312,
+   "textId": "1061_0120405",
+   "level": "B1",
+   "cls": "other-errors",
+   "src": "Ich habe darüber sehr gefreut .",
+   "trg": "Ich habe mich darüber sehr gefreut .",
+   "learner": "Ich habe darüber sehr gefreut.",
+   "edits": [
+    {
+     "a": 2,
+     "e": 2,
+     "type": "M:PRON",
+     "orig": "",
+     "cor": "mich"
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "gefreut"
+   ]
+  },
+  {
+   "line": 2313,
+   "textId": "1061_0120405",
+   "level": "B1",
+   "cls": "perfekt-error",
+   "src": "Wie schön dass du nachdem bestanden Prüfung nach Istanbul gefahren bis .",
+   "trg": "Wie schön , dass du nach der bestandenen Prüfung nach Istanbul gefahren bist .",
+   "learner": "Wie schön dass du nachdem bestanden Prüfung nach Istanbul gefahren bis.",
+   "edits": [
+    {
+     "a": 4,
+     "e": 5,
+     "type": "R:OTHER",
+     "orig": "nachdem",
+     "cor": "nach"
+    },
+    {
+     "a": 5,
+     "e": 5,
+     "type": "M:DET",
+     "orig": "",
+     "cor": "der"
+    },
+    {
+     "a": 5,
+     "e": 6,
+     "type": "R:MORPH",
+     "orig": "bestanden",
+     "cor": "bestandenen"
+    },
+    {
+     "a": 10,
+     "e": 11,
+     "type": "R:OTHER",
+     "orig": "bis",
+     "cor": "bist"
+    }
+   ],
+   "goldPerfekt": [
+    "gefahren",
+    "bist"
+   ]
+  },
+  {
+   "line": 2323,
+   "textId": "1071_0024874",
+   "level": "A2",
+   "cls": "other-errors",
+   "src": "Wie viele kg ist geboren ?",
+   "trg": "wievielen kg ist es geboren ?",
+   "learner": "Wie viele kg ist geboren?",
+   "edits": [
+    {
+     "a": 0,
+     "e": 2,
+     "type": "R:OTHER",
+     "orig": "Wie viele",
+     "cor": "wievielen"
+    },
+    {
+     "a": 4,
+     "e": 4,
+     "type": "M:PRON",
+     "orig": "",
+     "cor": "es"
+    }
+   ],
+   "goldPerfekt": [
+    "ist",
+    "geboren"
+   ],
+   "autoCls": "perfekt-error",
+   "handNote": "\"ist geboren\" is right; the edit adds the missing subject \"es\""
+  },
+  {
+   "line": 2328,
+   "textId": "1023_0107682",
+   "level": "B1",
+   "cls": "other-errors",
+   "src": "65185 WIESBADEN 0611 / 9988776 Objekt : Weitere informationen / Internationale Au-Pair SEHR GEEHRTER , SEHR GEEHRTE ; ICH HABE SEINE ANZEIGE IM ZEITUNG GELESEN , UND ICH BIN SEHR INTERESSIERT AUF EIN AU-PAIR IN DEUTSCHLAND ZU WERDEN : ICH SPRECHE SCHON EIN WENIG DEUTSCH ; SPANISCH ; ENGLISCH UND FRANZÖSISCH ; UND ICH GLAUBE DAS EIN AU-PAIR ERFAHRUNG WURDE MEIN DEUTSCHKENNTNISSE VERBESSEREN .",
+   "trg": "65185 WIESBADEN 0611 / 9988776 Objekt : Weitere Informationen / Internationale Au-Pair Sehr geehrter Herr , sehr geehrte Dame , ich habe seine Anzeige in der Zeitung gelesen und ich bin sehr interessiert , ein Au-Pair in Deutschland zu werden . Ich spreche schon ein wenig Deutsch , Spanisch , Englisch und Französisch ; und ich glaube , dass eine Au-Pair-Erfahrung meine Deutschkenntnisse verbessern würde .",
+   "learner": "65185 WIESBADEN 0611 / 9988776 Objekt: Weitere informationen / Internationale Au-Pair SEHR GEEHRTER, SEHR GEEHRTE; ICH HABE SEINE ANZEIGE IM ZEITUNG GELESEN, UND ICH BIN SEHR INTERESSIERT AUF EIN AU-PAIR IN DEUTSCHLAND ZU WERDEN: ICH SPRECHE SCHON EIN WENIG DEUTSCH; SPANISCH; ENGLISCH UND FRANZÖSISCH; UND ICH GLAUBE DAS EIN AU-PAIR ERFAHRUNG WURDE MEIN DEUTSCHKENNTNISSE VERBESSEREN.",
+   "edits": [
+    {
+     "a": 14,
+     "e": 14,
+     "type": "M:NOUN",
+     "orig": "",
+     "cor": "Herr"
+    },
+    {
+     "a": 17,
+     "e": 17,
+     "type": "M:NOUN",
+     "orig": "",
+     "cor": "Dame"
+    },
+    {
+     "a": 22,
+     "e": 23,
+     "type": "R:ADP",
+     "orig": "IM",
+     "cor": "in"
+    },
+    {
+     "a": 23,
+     "e": 23,
+     "type": "M:DET",
+     "orig": "",
+     "cor": "der"
+    },
+    {
+     "a": 31,
+     "e": 33,
+     "type": "R:OTHER",
+     "orig": "AUF EIN",
+     "cor": ", ein"
+    },
+    {
+     "a": 54,
+     "e": 55,
+     "type": "R:OTHER",
+     "orig": "GLAUBE",
+     "cor": "glaube ,"
+    },
+    {
+     "a": 55,
+     "e": 56,
+     "type": "R:OTHER",
+     "orig": "DAS",
+     "cor": "dass"
+    },
+    {
+     "a": 56,
+     "e": 57,
+     "type": "R:MORPH",
+     "orig": "EIN",
+     "cor": "eine"
+    },
+    {
+     "a": 57,
+     "e": 60,
+     "type": "R:OTHER",
+     "orig": "AU-PAIR ERFAHRUNG WURDE",
+     "cor": "Au-Pair-Erfahrung"
+    },
+    {
+     "a": 60,
+     "e": 61,
+     "type": "R:OTHER",
+     "orig": "MEIN",
+     "cor": "meine"
+    },
+    {
+     "a": 62,
+     "e": 63,
+     "type": "R:OTHER",
+     "orig": "VERBESSEREN",
+     "cor": "verbessern würde"
+    }
+   ],
+   "goldPerfekt": [
+    "habe",
+    "gelesen"
+   ]
+  }
+ ]
+}

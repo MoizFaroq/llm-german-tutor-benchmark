@@ -1,0 +1,23 @@
+{
+ "1300": { "exclude": "no Perfekt: \"verkauft\" is present tense; \"ist\" is a copula" },
+ "1397": { "exclude": "no Perfekt in the learner's or the gold sentence" },
+ "1437": { "exclude": "no Perfekt: gold \"nichts Neues passiert\" is present tense" },
+ "1571": { "exclude": "no Perfekt construction: \"bestanden\" is used as an adjective (gold: \"zur bestandenen Prüfung\"); the inserted \"haben\" is a main verb" },
+ "1729": { "exclude": "no Perfekt" },
+ "1738": { "exclude": "no Perfekt: gold \"viel Geld zu verdienen\"" },
+ "1739": { "exclude": "no Perfekt: \"gespannt\" is an adjective" },
+ "1799": { "exclude": "no Perfekt: \"gefällt\" is present tense" },
+ "1823": { "exclude": "no Perfekt: \"gespannt\" is an adjective" },
+ "2049": { "exclude": "no Perfekt: \"gespannt\" is an adjective" },
+ "2145": { "exclude": "no Perfekt: present tense (\"bekommt\")" },
+ "2156": { "exclude": "no Perfekt: \"ehrlich gesagt\" is a fixed phrase, the clause is present tense" },
+ "1280": { "cls": "other-errors", "note": "the Perfekt forms are right; the gold moves the auxiliary only because it turns the learner's fragment (\"wie ich ... entnommen habe\") into a main clause" },
+ "1282": { "cls": "perfekt-error", "goldPerfekt": ["habe", "gearbeitet"], "note": "the gold leaves the participle \"gearbeit\" uncorrected; it should be \"gearbeitet\"" },
+ "1322": { "cls": "no-error", "note": "the only edit joins the apostrophe in \"hab ´s\", which the app's spacing already does (\"hab´s\")" },
+ "1798": { "cls": "other-errors", "note": "\"besucht habe\" is right; the edits are wenn -> als, dir -> dich, letztes Mal" },
+ "2143": { "cls": "other-errors", "note": "\"habe ... bekommen\" is right; the edits are in the second clause (future with werde)" },
+ "2178": { "cls": "other-errors", "note": "\"angemeldet habe\" is right apart from the missing reflexive \"mich\"; the deleted \"informiert\" is not part of a Perfekt" },
+ "2181": { "cls": "other-errors", "note": "\"haben gesagt\" is right; the inserted \"ist\" is a copula" },
+ "2323": { "cls": "other-errors", "note": "\"ist geboren\" is right; the edit adds the missing subject \"es\"" },
+ "1732": { "note": "the gold replaces the learner's Perfekt with a noun (\"für deinen Besuch\"), so detection is judged by hand" }
+}
