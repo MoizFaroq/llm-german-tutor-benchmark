@@ -1,0 +1,164 @@
+{
+ "model": "anthropic/claude-opus-5.5",
+ "runs": 1,
+ "checks": 82,
+ "metrics": {
+  "A2": {
+   "Verdict accuracy": [
+    [
+     19,
+     20
+    ]
+   ],
+   "Perfekt errors found and fixed": [
+    [
+     8,
+     9
+    ]
+   ],
+   "Perfekt errors: verdict only": [
+    [
+     8,
+     9
+    ]
+   ],
+   "Other errors: verdict incorrect": [
+    [
+     7,
+     7
+    ]
+   ],
+   "Sentence false alarms": [
+    [
+     0,
+     4
+    ]
+   ],
+   "No-error: punctuation flagged": [
+    [
+     0,
+     4
+    ]
+   ],
+   "Sentence false alarms (raw)": [
+    [
+     0,
+     4
+    ]
+   ],
+   "Perfekt false alarms": [
+    [
+     0,
+     11
+    ]
+   ]
+  },
+  "B1": {
+   "Verdict accuracy": [
+    [
+     59,
+     62
+    ]
+   ],
+   "Perfekt errors found and fixed": [
+    [
+     23,
+     24
+    ]
+   ],
+   "Perfekt errors: verdict only": [
+    [
+     24,
+     24
+    ]
+   ],
+   "Other errors: verdict incorrect": [
+    [
+     27,
+     28
+    ]
+   ],
+   "Sentence false alarms": [
+    [
+     1,
+     10
+    ]
+   ],
+   "No-error: punctuation flagged": [
+    [
+     0,
+     10
+    ]
+   ],
+   "Sentence false alarms (raw)": [
+    [
+     2,
+     10
+    ]
+   ],
+   "Perfekt false alarms": [
+    [
+     0,
+     37
+    ]
+   ]
+  },
+  "All": {
+   "Verdict accuracy": [
+    [
+     78,
+     82
+    ]
+   ],
+   "Perfekt errors found and fixed": [
+    [
+     31,
+     33
+    ]
+   ],
+   "Perfekt errors: verdict only": [
+    [
+     32,
+     33
+    ]
+   ],
+   "Other errors: verdict incorrect": [
+    [
+     34,
+     35
+    ]
+   ],
+   "Sentence false alarms": [
+    [
+     1,
+     14
+    ]
+   ],
+   "No-error: punctuation flagged": [
+    [
+     0,
+     14
+    ]
+   ],
+   "Sentence false alarms (raw)": [
+    [
+     2,
+     14
+    ]
+   ],
+   "Perfekt false alarms": [
+    [
+     0,
+     48
+    ]
+   ]
+  }
+ },
+ "meanMs": 6905.719512195122,
+ "medianMs": 6221,
+ "quick": 0,
+ "errors": 2,
+ "sameVerdictAllRuns": null,
+ "costUsd": 1.146868,
+ "handPending": 0
+}
