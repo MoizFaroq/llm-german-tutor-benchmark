@@ -1,0 +1,738 @@
+{
+ "model": "gemma4:12b",
+ "started": "2026-12-13T21:48:40.631Z",
+ "results": [
+  {
+   "line": 1250,
+   "ms": 18087,
+   "quick": false,
+   "verdict": "correct",
+   "explanation": "Your sentence is grammatically correct! You used the Perfekt tense perfectly and the word order is natural.",
+   "correction": "Streu und Häuschen habe ich schon sauber gemacht.",
+   "guardedVerdict": "correct"
+  },
+  {
+   "line": 1273,
+   "ms": 66141,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The auxiliary verb 'haben' is missing. In a main clause, the conjugated verb must be in the second position.",
+   "correction": "Sehr geehrte Damen und Herren, mit Ihrer Anzeige haben wir am 1. April im Stadt X-Wohnungsamt gelesen.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1280,
+   "ms": 72011,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The sentence is a fragment and is missing a main clause. Also, 'Interesse' is spelled with a double 's'.",
+   "correction": "0611 / 9988776 Sehr geehrte Damen und Herren, ich habe Ihre Anzeige mit großem Interesse gelesen.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1282,
+   "ms": 28156,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "After 'seit', you need the dative plural 'Jahren'. The past participle of 'arbeiten' is 'gearbeitet'. Also, the modal verb 'möchte' is followed by an infinitive without 'zu'.",
+   "correction": "Seit zwei Jahren habe ich in Spanien als Au-pair gearbeitet und jetzt möchte ich in Deutschland eine neue Erfahrung mit einer deutschen Familie haben.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1309,
+   "ms": 23270,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The word 'Senat' needs a definite article ('Der Senat'). Also, 'Möglichkeiten' must be plural and capitalized because it is a noun.",
+   "correction": "Der Senat hat viele Möglichkeiten für Kinder und arme Leute gegeben.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1322,
+   "ms": 39563,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "You need a comma after 'Jens' to separate the name from the rest of the sentence. Also, use a standard apostrophe (') instead of an accent mark (´).",
+   "correction": "Mein Freund Jens, ich habe es gehört, du bist Vater geworden.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1330,
+   "ms": 43208,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "Julia is a female name, so you should use 'Liebe' instead of 'Lieber'. Also, for dates in a letter header, we use 'am' or 'den' instead of 'dem'.",
+   "correction": "Stadt X, am 05. Januar 2012. Liebe Julia, ich habe eine Fahrkarte für einen Wochenendausflug gekauft.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1343,
+   "ms": 101476,
+   "quick": true,
+   "verdict": "incorrect",
+   "explanation": "There are several errors: 'Technicschule' is not a standard word (use 'Technikschule'), 'um dass Wissenschaft zu besitzen' is not natural (use 'um Wissen zu erwerben'), and 'flexibil' is not a German word (use 'flexibel'). Also, 'Als' is used for past events; for present situations, use 'Da' or 'Weil'.",
+   "correction": "Ich interessiere mich für elektronische Datenverarbeitung, dafür habe ich eine Technikschule besucht, um Wissen zu erwerben. Da ich in Stadt X wohne und einen Wagen habe, bin ich sehr flexibel.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1344,
+   "ms": 98778,
+   "quick": true,
+   "verdict": "correct",
+   "explanation": "Your sentence is grammatically correct and very well structured! You correctly used 'haben' as the auxiliary verb for both 'arbeiten' and 'haben'.",
+   "correction": "Ich habe durch ein Jahr in der Versicherungfirma im Verkauf gearbeitet und ich habe einen guten Kundenkontakt gehabt.",
+   "guardedVerdict": "correct"
+  },
+  {
+   "line": 1348,
+   "ms": 26804,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The preposition 'mit' requires the dative case, so it should be 'großem' instead of 'großerm'. Also, 'Zeitschrift' is feminine, so you must use 'in der Zeitschrift' instead of 'im'.",
+   "correction": "Bewerbung als Vertriebspraktikantin Sehr geehrte Damen und Herren, ich habe Ihre Anzeige mit großem Interesse in der Zeitschrift gelesen.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1353,
+   "ms": 25409,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "In German, the country is called \"die Türkei\". Since it follows the preposition \"in\", it must be in the dative case: \"in der Türkei\".",
+   "correction": "Als ich in der Türkei war, habe ich elf Jahre als Lehrerin gearbeitet.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1394,
+   "ms": 22242,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The word 'gekrigt' is spelled incorrectly. The past participle of 'kriegen' is 'gekriegt'.",
+   "correction": "Deswegen hat sie einen zum Geburtstag gekriegt.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1411,
+   "ms": 95497,
+   "quick": true,
+   "verdict": "incorrect",
+   "explanation": "There are a few errors: 'Sommer Olimpic' should be 'Olympischen Sommerspielen'. 'Leider' should not be followed by a comma. 'In die Kirche arbeiten' is incorrect; you should use 'in der Kirche' (location) or 'in der Kirche arbeiten'. Also, 'Zeit' is feminine, so it is 'keine Zeit'.",
+   "correction": "Julia, ich habe einen Wochenendausflug zu den Olympischen Sommerspielen nach London gekauft. Leider kann ich nicht fahren, weil ich in der Kirche arbeiten muss und keine Zeit habe.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1439,
+   "ms": 36586,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "You need to use 'einen Ausflug' because 'Ausflug' is masculine and is the direct object (accusative). Also, the verb must be in the second position, so it should be 'Am Abend haben wir...'. In the last part, the verb 'haben' should follow the subject 'wir'.",
+   "correction": "Wir können zusammen einen Ausflug machen. An Silvester habe ich viel Spaß mit meiner Familie gemacht. Am Abend haben wir zusammen gegessen und wir haben uns auch das Feuerwerk angesehen.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1443,
+   "ms": 32352,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "You used 'habe' (singular) instead of 'haben' (plural) for the subject 'Wir'. Also, you should use a period to separate the sentences instead of a comma.",
+   "correction": "Die Silvesternacht haben Maria und ich wie jedes Jahr mit Stefan und Katharina verbracht. Wir haben zusammen getanzt und getrunken, das war sehr schön.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1507,
+   "ms": 95289,
+   "quick": true,
+   "verdict": "correct",
+   "explanation": "The sentence is grammatically correct. However, in German, the word 'ich' should not be capitalized unless it is at the beginning of a sentence.",
+   "correction": "Aber ich habe die Fahrkarte schon gekauft, und die Fahrkarte kann ich auch nicht zurückgeben, möchtest du die Fahrkarte haben?",
+   "guardedVerdict": "correct"
+  },
+  {
+   "line": 1512,
+   "ms": 28730,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The word 'froh' is an adjective, but you need a verb here. The correct verb is 'freuen', so it should be 'Ich freue mich'.",
+   "correction": "Ich freue mich, dass du mir geschrieben hast.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1514,
+   "ms": 95511,
+   "quick": true,
+   "verdict": "incorrect",
+   "explanation": "The past participle of 'finden' is 'gefunden', not 'gefundet'. Also, 'bis' is a conjunction and should be followed by a subject and verb, or you can use 'bis zum Ende' to describe the duration.",
+   "correction": "Mein Mann hat endlich einen Arbeitsplatz gefunden und ich habe nach zwei Wochen bis zum Ende des Deutschkurses gewartet.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1516,
+   "ms": 35466,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "You need the word 'es' after 'finde' to make the sentence grammatically complete. Also, the verb 'schenken' requires the dative case for the person receiving the gift, so it should be 'deinem Sohn' instead of 'deinen Sohn'.",
+   "correction": "Ich finde es sehr gut, dass du deinem Sohn eine Katze geschenkt hast.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1519,
+   "ms": 26615,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The word 'Geburtstag' is masculine, so it must be 'meinen' in the accusative case. Also, the preposition 'mit' requires the dative case, so 'Gäste' becomes 'Gästen'.",
+   "correction": "Für meinen Geburtstag habe ich mit allen Gästen gesprochen und ich habe gesagt, dass ich einen Hund als Geschenk wünsche.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1605,
+   "ms": 20959,
+   "quick": false,
+   "verdict": "correct",
+   "explanation": "The sentence is grammatically correct. You used the correct auxiliary verb 'haben' and the past participle 'gefunden'.",
+   "correction": "Ich habe eine Arbeit in Neuburg gefunden.",
+   "guardedVerdict": "correct"
+  },
+  {
+   "line": 1608,
+   "ms": 24489,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The verb 'finden' must be in the past participle form 'gefunden' to form the Perfekt tense. Also, you need an article like 'eine' before 'neue Schule'.",
+   "correction": "Ich habe eine neue Schule gefunden.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1639,
+   "ms": 21104,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The word 'Spielt' is a verb form. To refer to a game or a match, you should use the noun 'Spiel'.",
+   "correction": "Ich habe eine Fahrkarte für einen Wochenendausflug gekauft, aber ich kann leider nicht fahren, weil ich ein Spiel habe.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1642,
+   "ms": 51683,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "\"nichts\" is spelled with an 's'. The phrase \"um nichts\" doesn't make sense here; \"einfach so\" (just because) is a better way to say you did it for no specific reason. Also, \"Glücklicherweise\" sounds more natural at the beginning of the sentence.",
+   "correction": "Glücklicherweise habe ich eine Fahrkarte für einen Wochenendausflug gekauft.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1648,
+   "ms": 24274,
+   "quick": false,
+   "verdict": "correct",
+   "explanation": "Your sentence is perfectly correct! You used the Perfekt tense correctly with 'habe ... gekauft'.",
+   "correction": "Liebe Julia, ich will nach Paris fahren, denn ich habe eine Fahrkarte für einen Wochenendausflug gekauft.",
+   "guardedVerdict": "correct"
+  },
+  {
+   "line": 1657,
+   "ms": 21729,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The word 'interessire' is spelled incorrectly. It should be 'interessiere'.",
+   "correction": "Sehr geehrte Damen und Herren, Ihre Anzeige im Internet habe ich gelesen und interessiere mich sehr dafür.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1662,
+   "ms": 21564,
+   "quick": false,
+   "verdict": "correct",
+   "explanation": "This sentence is perfectly correct! You used the Perfekt tense correctly with 'haben' and 'studiert'.",
+   "correction": "Nach meinem Schulabschluss habe ich Informatik studiert.",
+   "guardedVerdict": "correct"
+  },
+  {
+   "line": 1672,
+   "ms": 27586,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The word 'Brief' is masculine (der Brief). Since it is the direct object of the sentence, it must be in the accusative case, so it should be 'deinen Brief' instead of 'deine Brief'.",
+   "correction": "Gestern habe ich deinen Brief bekommen.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1681,
+   "ms": 26455,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The preposition 'mit' always requires the dative case. Since 'Familie' is feminine, the possessive pronoun must be 'meiner'.",
+   "correction": "Ich bin mit meiner Familie gefahren.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1687,
+   "ms": 97677,
+   "quick": false,
+   "error": "Model JSON failed validation: ✖ Too big: expected string to have <=300 characters\n  → at checks[0].correction"
+  },
+  {
+   "line": 1730,
+   "ms": 48225,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "Silvesternacht is written as one word. 'Fliegen' is a movement from one place to another, so it takes 'sein' (bin geflogen). 'Mit' is a dative preposition, so it must be 'mit meiner Familie'. Also, the second part should be in the Perfekt ('Spaß gehabt').",
+   "correction": "In der Silvesternacht bin ich nach Mexiko geflogen und habe mit meiner Familie viel Spaß gehabt.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1731,
+   "ms": 21967,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The word 'vielen' is incorrect here; you need the accusative plural 'viele'. Also, 'Spiele' (games) must be capitalized because it is a noun.",
+   "correction": "Mein Bruder und ich haben viele Spiele gespielt.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1732,
+   "ms": 76972,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "Sommer is masculine, so you must use 'Diesen Sommer'. Also, 'deine' needs a noun after it, and 'frei' does not fit in this context.",
+   "correction": "Diesen Sommer haben wir dich besucht.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1735,
+   "ms": 37081,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "In the Perfekt tense, you must use the past participle 'erzählt' instead of the infinitive 'erzählen'. Also, the verb 'erzählen' takes a dative object, so 'dir' is correct instead of 'dich'.",
+   "correction": "Ich habe dir nicht erzählt, dass ich eine neue Arbeit gefunden habe!",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1742,
+   "ms": 36774,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The sentence is incomplete because it ends with a date without a verb. It is better to integrate the date into the main sentence to make it a complete thought.",
+   "correction": "Also habe ich am 15.07.2012 eine Arbeit in Neuburg gefunden.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1788,
+   "ms": 28033,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The verb 'beginnen' is conjugated as 'beginne' in the first person. Also, for a specific date, you should use 'am' or 'ab' instead of 'von'.",
+   "correction": "Lieber Ingo, ich habe eine Arbeit in Neuburg gefunden und ich beginne am 1. Juli 2012.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1798,
+   "ms": 27716,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "Use 'als' instead of 'wenn' for a single event in the past. Also, 'besuchen' takes the accusative case, so it should be 'dich' instead of 'dir'.",
+   "correction": "Es war sehr schön, als ich dich letztes Mal besucht habe.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1818,
+   "ms": 24555,
+   "quick": false,
+   "verdict": "correct",
+   "explanation": "The sentence is grammatically correct. You correctly used the Perfekt tense with the auxiliary verb 'haben' and the past participle 'verbracht'.",
+   "correction": "Die Silvesternacht haben wir sehr schön verbracht.",
+   "guardedVerdict": "correct"
+  },
+  {
+   "line": 1819,
+   "ms": 24775,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The sentence is missing a subject and the auxiliary verb 'hat'. There are also spelling mistakes: 'zusammen' (not zusamen), 'und' (not un), and 'gefeiert' (not gefaiert).",
+   "correction": "Die ganze Familie hat zusammen gekocht, gegessen und gefeiert.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1825,
+   "ms": 34007,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The verb 'sehen' needs a reflexive pronoun 'uns' to mean 'seen each other'. Also, 'lange' is the correct form to use for 'for a long time' in this context.",
+   "correction": "Wir haben uns schon lange nicht gesehen.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1870,
+   "ms": 56642,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The word 'verschiedene' is an adjective and usually needs a noun like 'Gerichte' (dishes) or 'Sachen' (things) to follow it. Without a noun, the sentence feels incomplete.",
+   "correction": "An Silvester habe ich verschiedene Gerichte gekocht.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1871,
+   "ms": 67691,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The word order is incorrect, and 'gegessen' is spelled wrong. In the Perfekt tense, the auxiliary verb 'habe' should be in the second position, and the past participle should be at the end of the sentence.",
+   "correction": "Ich habe Rotwein gegessen und getrunken.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1872,
+   "ms": 33066,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The word order in the second part of the sentence is incorrect. After 'und', you should use the standard word order: 'haben das Feuerwerk angesehen' or 'wir haben das Feuerwerk angesehen'.",
+   "correction": "Später sind wir auch dann in die Bahnhofsstraße gegangen und haben das Feuerwerk angesehen.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1897,
+   "ms": 15331,
+   "quick": false,
+   "verdict": "correct",
+   "explanation": "Perfect! Your sentence is grammatically correct.",
+   "correction": "Du bist jetzt Vater geworden.",
+   "guardedVerdict": "correct"
+  },
+  {
+   "line": 1898,
+   "ms": 30801,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The subject should be in the nominative case ('das Baby') instead of 'des Babys'. Also, 'geboren' uses the auxiliary verb 'sein' because it describes a change of state.",
+   "correction": "Wann ist das Baby geboren?",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1926,
+   "ms": 92995,
+   "quick": true,
+   "verdict": "incorrect",
+   "explanation": "There are several errors: 'braucht' is the correct conjugation for 'sie' (she/they), 'für' is the German word for 'for', and 'nächsten' is the correct adjective ending. Also, 'gehört' (heard) should be 'gehört' but the preposition is 'von' or 'über'. 'Große' is the correct spelling for 'big'.",
+   "correction": "Sie braucht eine Wohnung für die nächsten Monate, vielleicht haben sie von einer großen Wohnung für sie gehört... Danke für die Hilfe!!! Viele Grüße, Tobias",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1985,
+   "ms": 24545,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The sentence is missing the auxiliary verb 'habe' to form the Perfekt tense. In a main clause, the conjugated verb must be in the second position.",
+   "correction": "Also habe ich deinem Sohn gerne eine Katze geschenkt, uns geht es ganz gut.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1990,
+   "ms": 54764,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "You should use 'Im' before the month to say 'in March'. Also, the standard expression is 'mit großem Interesse' (dative case) rather than 'mit dem grossen Interesse'.",
+   "correction": "Im März 2010 habe ich mit großem Interesse in der Zeitung (Bund) Ihre Anzeigen gelesen.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1996,
+   "ms": 42718,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The preposition 'in' requires the dative case, so it should be 'meinem'. The past participle of 'abschließen' is 'abgeschlossen', and you should use 'als' to describe a profession.",
+   "correction": "In meinem Land habe ich die Matura als Detailhandelsfachfrau abgeschlossen.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 1997,
+   "ms": 25667,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The verb 'arbeiten' needs an 'e' at the end for the first person ('ich arbeite'). Also, 'in' requires the dative case for location, so it should be 'in dieser Branche' instead of 'in diese Branche'.",
+   "correction": "Ich arbeite gern in dieser Branche, hier in der Schweiz habe ich bei Fust zwei Jahre gearbeitet.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 2005,
+   "ms": 36532,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "In German, you must use 'ich' instead of 'i'. Also, 'eine' is singular, so you should use 'Arbeit' instead of the plural 'Arbeiten'.",
+   "correction": "Wie geht's dir? Mir geht's gut, aber ich habe eine Arbeit in Neuburg gefunden.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 2042,
+   "ms": 24702,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The word 'Jetzt' is spelled with a 't' at the end. You used 'hohe' (high) instead of the verb 'habe' (have), and 'Arbeitserlaubnis' only has one 's' at the end.",
+   "correction": "Jetzt habe ich meine Arbeitserlaubnis bekommen.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 2047,
+   "ms": 20760,
+   "quick": false,
+   "verdict": "correct",
+   "explanation": "The sentence is grammatically correct. You used the Perfekt tense correctly with the auxiliary verb 'haben'.",
+   "correction": "An Silvester habe ich viel Spaß gehabt.",
+   "guardedVerdict": "correct"
+  },
+  {
+   "line": 2048,
+   "ms": 31570,
+   "quick": false,
+   "verdict": "correct",
+   "explanation": "Your sentence is grammatically correct! You used the Perfekt tense perfectly for all the actions.",
+   "correction": "Wir haben viel Feuerwerk angesehen, viel getrunken, viel getanzt. Silvester war sehr lustig.",
+   "guardedVerdict": "correct"
+  },
+  {
+   "line": 2098,
+   "ms": 29690,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The verb 'haben' must be conjugated as 'habe' for 'Ich'. The past participle of 'finden' is 'gefunden', and 'Ich' takes the verb form 'beginne'.",
+   "correction": "Ich habe eine Arbeit in Neuburg gefunden. Ich beginne am 1. Juli.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 2105,
+   "ms": 22029,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The phrase 'in Schule' is missing an article. In German, you should say 'in der Schule' to indicate the location.",
+   "correction": "Heute habe ich meine Prüfung in der Schule gemacht.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 2106,
+   "ms": 75654,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "Freuen is a verb, so you should say 'Ich freue mich' instead of 'Ich bin freue'. 'Brief' is masculine, so it needs the accusative 'einen'. Also, the past participle of 'schreiben' is 'geschrieben', and the verb must be 'hast' to match 'du'.",
+   "correction": "Ich freue mich so, dass du mir einen Brief geschrieben hast.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 2107,
+   "ms": 36909,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The second part of the sentence is incorrect. 'worde' is not a valid verb form, and the past participle of 'mitbringen' is 'mitgebracht'. Since 'mitbringen' is a transitive verb, it requires the auxiliary 'haben'.",
+   "correction": "Im Sommer besuchte ich meine Tante in Frankreich und ich habe viele Dinge mitgebracht.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 2108,
+   "ms": 32063,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "\"schönen\" is spelled incorrectly and has the wrong ending. Since \"Land\" is neuter, the adjective \"schön\" needs the ending \"-es\" when used with the article \"ein\".",
+   "correction": "Meine Tante hat gesagt, es ist ein schönes Land.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 2134,
+   "ms": 29780,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "You need a comma before 'was' to separate the relative clause. A comma is also required after 'frißt' to separate the two parts of the sentence.",
+   "correction": "Das, was sie frißt, habe ich alles früher gekauft.",
+   "guardedVerdict": "correct"
+  },
+  {
+   "line": 2139,
+   "ms": 31817,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The word 'Libe' is a spelling mistake and should be 'Liebe'. The past participle of 'schreiben' is 'geschrieben', not 'geschreiben'. Also, a comma is needed before 'dass'.",
+   "correction": "28.02.2012 Liebe Silke, schön, dass du mir wieder geschrieben hast.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 2143,
+   "ms": 31358,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The word 'eigentlich' is spelled with an 'e' instead of an 'i'. Also, the second part of the sentence needs a subject ('ich') and the verb 'habe' must be in the second position.",
+   "correction": "Ich habe eigentlich eine Stelle im Supermarkt bekommen und habe dann keine Probleme mehr mit Geld.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 2149,
+   "ms": 28086,
+   "quick": false,
+   "verdict": "correct",
+   "explanation": "Your sentence is perfectly correct! You used the Perfekt tense correctly with 'hast geschrieben'.",
+   "correction": "Liebe Silke, es freut mich, dass du mir geschrieben hast, ich finde das nett wie immer.",
+   "guardedVerdict": "correct"
+  },
+  {
+   "line": 2169,
+   "ms": 21001,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "In a subordinate clause starting with 'Bevor', the conjugated verb must go to the very end of the sentence.",
+   "correction": "Bevor er gestorben ist.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 2176,
+   "ms": 49532,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "There are a few mistakes: 'Herren' is spelled with an 'e', and 'letzten Monat' needs an 'n' for the accusative case. Also, 'bewerben' is a reflexive verb, so you must use 'mich' and the preposition 'bei' for the company.",
+   "correction": "Sehr geehrte Damen und Herren, letzten Monat habe ich mich bei der Au-pair-Agentur Schultz & Partner beworben.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 2177,
+   "ms": 88689,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The verb must be in the second position (Leider möchte ich). 'Sagen' is not a reflexive verb, and 'gekommen bin' is used for arriving. Also, 'in einer Gastfamilie' and 'von der Stadt' require the dative case.",
+   "correction": "Leider möchte ich sagen, dass ich unzufrieden bin, weil ich nach Deutschland gekommen bin. Ich wohne in einer Gastfamilie, die in einem sehr kleinen Haus wohnt, das weit weg von der Stadt ist, in der ich wohnen möchte.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 2178,
+   "ms": 46484,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The word order and grammar are incorrect. 'Familie' is singular, so it takes 'ist'. Also, 'im Zentrum' is the correct way to say 'in the center'.",
+   "correction": "Seit ich mich angemeldet habe, habe ich schon geklärt, dass ich im Zentrum wohnen möchte. Die Familie ist sehr nett, aber sie wohnen in einem kleinen Haus.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 2180,
+   "ms": 28320,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "'Problem' is neuter, so it should be 'Das andere Problem'. Also, 'Chance' is spelled with an 'a'. You need a 'dass' (that) clause to connect the two parts of the sentence.",
+   "correction": "Das andere Problem war, dass ich zu lange auf die Chance gewartet habe.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 2181,
+   "ms": 40698,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The word 'Firma' was misspelled as 'Ferma'. 'Günstig' and 'teuer' are adjectives and do not need extra endings here. Also, 'aber' (but) is the correct word to use instead of 'sonst' (otherwise).",
+   "correction": "Sie haben gesagt, dass Ihre Firma günstig ist, aber ich finde sie sehr teuer.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 2182,
+   "ms": 44567,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "This sentence is missing a subject and has grammar errors. The preposition 'für' requires the accusative case, so it should be 'für mich' instead of 'für ich'.",
+   "correction": "Ich habe den Service für mich.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 2185,
+   "ms": 73222,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The sentence structure is incorrect. 'Bitten' takes an accusative object (Sie), and 'ausgeben' is used for spending money, while 'kosten' is used for the price of an item. The 'dass' clause also needs a conjugated verb at the end.",
+   "correction": "Ich möchte Sie bitten, mir die 500 € für diese Bewerbung zurückzuzahlen, da ich viel Geld ausgegeben habe.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 2204,
+   "ms": 19233,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "You used 'arbeite' (a verb) instead of the noun 'Arbeit'. Also, the Perfekt tense requires the auxiliary verb 'habe' at the end of the 'weil' clause.",
+   "correction": "Jetzt bin ich sehr glücklich, weil ich eine neue Arbeit bekommen habe.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 2209,
+   "ms": 20438,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "In a German sentence using the Perfekt tense, the past participle (gekocht) must always be placed at the very end of the sentence. You should move 'für meine Familie' before the verb.",
+   "correction": "Die Silvesternacht habe ich für meine Familie gekocht.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 2210,
+   "ms": 39654,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The phrase 'dann nach hause zurück' is missing a verb. You need a verb like 'sind ... zurückgekehrt' to complete the action.",
+   "correction": "Später sind wir ins Kino gegangen, dann sind wir nach Hause zurückgekehrt. Dann haben wir noch einmal zusammen gekocht.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 2212,
+   "ms": 74334,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The word 'Uhr' cannot stand alone at the beginning of a sentence. You need to include a specific time, for example, 'Um 8 Uhr'.",
+   "correction": "Um 8 Uhr sind wir in die Stadt gegangen, wo wir uns das Feuerwerk angesehen.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 2266,
+   "ms": 96376,
+   "quick": true,
+   "verdict": "incorrect",
+   "explanation": "There are a few mistakes: 'Idee' needs an article ('eine'), 'viele Zeit' should be 'lange Zeit', and the word order in the second clause is incorrect. After 'weil', the verb 'habe' should be at the end, and 'will' should come before the subject 'ich'. Also, 'zehehen' is spelled incorrectly.",
+   "correction": "Das ist eine super Idee, weil ich dich lange Zeit nicht gesehen habe und ich gern in die Türkei reisen will.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 2275,
+   "ms": 19599,
+   "quick": false,
+   "verdict": "correct",
+   "explanation": "The sentence is perfectly correct. You used the Perfekt tense correctly with the auxiliary verb 'haben'.",
+   "correction": "Lieber Jens, was habe ich gestern gehört?",
+   "guardedVerdict": "correct"
+  },
+  {
+   "line": 2276,
+   "ms": 28884,
+   "quick": false,
+   "verdict": "correct",
+   "explanation": "Your sentence is perfect! You correctly used 'sein' as the auxiliary verb because 'werden' describes a change of state.",
+   "correction": "Du bist Vater geworden!!! Oh, das ist SUPER, wunderbar, toll!",
+   "guardedVerdict": "correct"
+  },
+  {
+   "line": 2312,
+   "ms": 18481,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The verb 'freuen' is reflexive, which means you need to include 'mich' in the sentence. In German, we say 'sich freuen'.",
+   "correction": "Ich habe mich darüber sehr gefreut.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 2313,
+   "ms": 37994,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The verb 'fahren' describes a movement from one place to another, so it requires the auxiliary verb 'sein' (bist) instead of 'bis'. Also, 'nachdem bestanden Prüfung' is not grammatically correct; it is better to use 'nach der bestandenen Prüfung'.",
+   "correction": "Wie schön, dass du nach der bestandenen Prüfung nach Istanbul gefahren bist.",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 2323,
+   "ms": 40557,
+   "quick": false,
+   "verdict": "incorrect",
+   "explanation": "The sentence 'Wie viele kg ist geboren?' is not correct because 'geboren' refers to the act of being born, not weight. To ask about weight, you should use the verb 'wiegen' (to weigh).",
+   "correction": "Wie viel hat das Baby gewogen?",
+   "guardedVerdict": "incorrect"
+  },
+  {
+   "line": 2328,
+   "ms": 95252,
+   "quick": false,
+   "error": "Model JSON failed validation: ✖ Too big: expected string to have <=300 characters\n  → at checks[0].correction"
+  }
+ ]
+}
