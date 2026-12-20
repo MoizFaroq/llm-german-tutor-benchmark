@@ -1,0 +1,356 @@
+{
+ "model": "deepseek/deepseek-v4-pro-0813",
+ "runs": 3,
+ "checks": 246,
+ "metrics": {
+  "A2": {
+   "Verdict accuracy": [
+    [
+     19,
+     20
+    ],
+    [
+     19,
+     20
+    ],
+    [
+     18,
+     20
+    ]
+   ],
+   "Perfekt errors found and fixed": [
+    [
+     7,
+     9
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     8,
+     9
+    ]
+   ],
+   "Perfekt errors: verdict only": [
+    [
+     8,
+     9
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     8,
+     9
+    ]
+   ],
+   "Other errors: verdict incorrect": [
+    [
+     7,
+     7
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     7,
+     7
+    ]
+   ],
+   "Sentence false alarms": [
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     4
+    ]
+   ],
+   "No-error: punctuation flagged": [
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "Sentence false alarms (raw)": [
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "Perfekt false alarms": [
+    [
+     0,
+     11
+    ],
+    [
+     1,
+     11
+    ],
+    [
+     0,
+     11
+    ]
+   ]
+  },
+  "B1": {
+   "Verdict accuracy": [
+    [
+     61,
+     62
+    ],
+    [
+     57,
+     62
+    ],
+    [
+     58,
+     62
+    ]
+   ],
+   "Perfekt errors found and fixed": [
+    [
+     23,
+     24
+    ],
+    [
+     23,
+     24
+    ],
+    [
+     23,
+     24
+    ]
+   ],
+   "Perfekt errors: verdict only": [
+    [
+     24,
+     24
+    ],
+    [
+     24,
+     24
+    ],
+    [
+     23,
+     24
+    ]
+   ],
+   "Other errors: verdict incorrect": [
+    [
+     27,
+     28
+    ],
+    [
+     25,
+     28
+    ],
+    [
+     26,
+     28
+    ]
+   ],
+   "Sentence false alarms": [
+    [
+     0,
+     10
+    ],
+    [
+     2,
+     10
+    ],
+    [
+     1,
+     10
+    ]
+   ],
+   "No-error: punctuation flagged": [
+    [
+     0,
+     10
+    ],
+    [
+     0,
+     10
+    ],
+    [
+     0,
+     10
+    ]
+   ],
+   "Sentence false alarms (raw)": [
+    [
+     0,
+     10
+    ],
+    [
+     2,
+     10
+    ],
+    [
+     1,
+     10
+    ]
+   ],
+   "Perfekt false alarms": [
+    [
+     0,
+     37
+    ],
+    [
+     0,
+     37
+    ],
+    [
+     0,
+     37
+    ]
+   ]
+  },
+  "All": {
+   "Verdict accuracy": [
+    [
+     80,
+     82
+    ],
+    [
+     76,
+     82
+    ],
+    [
+     76,
+     82
+    ]
+   ],
+   "Perfekt errors found and fixed": [
+    [
+     30,
+     33
+    ],
+    [
+     31,
+     33
+    ],
+    [
+     31,
+     33
+    ]
+   ],
+   "Perfekt errors: verdict only": [
+    [
+     32,
+     33
+    ],
+    [
+     32,
+     33
+    ],
+    [
+     31,
+     33
+    ]
+   ],
+   "Other errors: verdict incorrect": [
+    [
+     34,
+     35
+    ],
+    [
+     32,
+     35
+    ],
+    [
+     33,
+     35
+    ]
+   ],
+   "Sentence false alarms": [
+    [
+     0,
+     14
+    ],
+    [
+     2,
+     14
+    ],
+    [
+     1,
+     14
+    ]
+   ],
+   "No-error: punctuation flagged": [
+    [
+     0,
+     14
+    ],
+    [
+     0,
+     14
+    ],
+    [
+     1,
+     14
+    ]
+   ],
+   "Sentence false alarms (raw)": [
+    [
+     0,
+     14
+    ],
+    [
+     2,
+     14
+    ],
+    [
+     2,
+     14
+    ]
+   ],
+   "Perfekt false alarms": [
+    [
+     0,
+     48
+    ],
+    [
+     1,
+     48
+    ],
+    [
+     0,
+     48
+    ]
+   ]
+  }
+ },
+ "meanMs": 12141.30487804878,
+ "medianMs": 9641,
+ "quick": 2,
+ "errors": 6,
+ "sameVerdictAllRuns": 74,
+ "costUsd": 0.27461466240000015,
+ "handPending": 0
+}
