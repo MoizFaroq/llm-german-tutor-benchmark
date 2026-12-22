@@ -85,6 +85,9 @@ Pooled over all runs. Full table, including per-level results, consistency and c
 - **No human expert adjudication.** The gold is human; the hand checks and filtering decisions were made by an AI assistant.
 - **Possible training-data contamination.** The corpus has been public since 2018; any model may have seen it.
 - **Informal earlier model tests.** Before this benchmark, models were compared informally (logged by the author as tests #1–#21: hand-written sentences, mostly one run, no fixed scoring). They guided the choice of `gemma4:12b` for the app but are **not** reported as results here. The more systematic screening (two hand-written tests with 12 mistakes, 3 runs each, same setup for all 8 local models: `gemma4:12b`, `gemma4:12b-it-qat`, `qwen3:30b-a3b`, `qwen3:8b`, `qwen2.5:14b`, `qwen2.5:7b`, `mistral-nemo`, `mistral-small3.2`) is in [`results/screening/`](results/screening/correction-benchmarks.md). `gemma4:12b` found 36/36 mistakes with 30/36 fully correct explanations; the closest, `qwen3:30b-a3b`, found 35/36 but explained 15/36 fully correctly. Graded by an AI assistant.
+
+  ![8 local models screened](results/screening/screening-8-models.png)
+
 - **Settings differ slightly for Opus** (no temperature control on OpenRouter), and cloud timings include network and provider load.
 - **Development process.** The study was designed and directed by the author; most code and the method write-up were produced with an AI coding assistant (Claude Code).
 
